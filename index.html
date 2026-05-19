@@ -1,0 +1,2059 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>养生纪元 · 31岁的逆生长计划</title>
+<meta name="theme-color" content="#1a1612">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="养生纪元">
+
+<link rel="manifest" href='data:application/manifest+json;charset=utf-8,{"name":"养生纪元","short_name":"养生纪元","start_url":".","display":"standalone","background_color":"%23f5efe4","theme_color":"%231a1612","icons":[{"src":"data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 192 192\"><rect width=\"192\" height=\"192\" fill=\"%231a1612\"/><text x=\"96\" y=\"130\" font-family=\"serif\" font-size=\"120\" fill=\"%23b8945a\" text-anchor=\"middle\" font-weight=\"bold\">养</text></svg>","sizes":"192x192","type":"image/svg+xml"}]}'>
+
+<link rel="apple-touch-icon" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180"><rect width="180" height="180" fill="%231a1612" rx="40"/><text x="90" y="125" font-family="serif" font-size="110" fill="%23b8945a" text-anchor="middle" font-weight="bold">养</text></svg>'>
+<link rel="icon" type="image/svg+xml" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="%231a1612"/><text x="16" y="22" font-family="serif" font-size="20" fill="%23b8945a" text-anchor="middle" font-weight="bold">养</text></svg>'>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=ZCOOL+XiaoWei&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --ink: #1a1612;
+  --paper: #f5efe4;
+  --paper-warm: #ede4d3;
+  --gold: #b8945a;
+  --gold-dark: #8b6b3a;
+  --jade: #5a7a5a;
+  --jade-light: #7a9a7a;
+  --vermillion: #b03a2e;
+  --vermillion-light: #d4574a;
+  --muted: #8a7f70;
+  --line: rgba(26, 22, 18, 0.15);
+  --line-strong: rgba(26, 22, 18, 0.4);
+  --shadow-soft: 0 2px 12px rgba(26, 22, 18, 0.08);
+  --shadow-deep: 0 8px 32px rgba(26, 22, 18, 0.15);
+  --blue: #4a6fa5;
+  --purple: #7a5a8a;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { font-size: 15px; }
+
+body {
+  font-family: 'Noto Serif SC', serif;
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100vh;
+  line-height: 1.6;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(184, 148, 90, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(90, 122, 90, 0.05) 0%, transparent 50%);
+  background-attachment: fixed;
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-top: env(safe-area-inset-top);
+}
+
+/* ===== 顶部导航 ===== */
+.header {
+  padding: 2.5rem 2rem 1.5rem;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+}
+
+.header-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.brand { display: flex; align-items: baseline; gap: 1rem; }
+.brand-zh { font-family: 'ZCOOL XiaoWei', serif; font-size: 2.4rem; color: var(--ink); letter-spacing: 0.1em; line-height: 1; }
+.brand-en { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--muted); letter-spacing: 0.3em; text-transform: uppercase; }
+
+.header-meta { display: flex; gap: 1.5rem; align-items: center; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--muted); }
+.header-meta-item { display: flex; flex-direction: column; gap: 0.2rem; }
+.header-meta-label { letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.65rem; }
+.header-meta-value { color: var(--ink); font-weight: 700; font-size: 0.95rem; }
+
+/* ===== 工具栏 ===== */
+.toolbar { display: flex; gap: 0.5rem; margin-top: 1rem; flex-wrap: wrap; }
+.tool-btn {
+  background: transparent; border: 1px solid var(--line); padding: 0.4rem 0.8rem;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--muted);
+  cursor: pointer; letter-spacing: 0.1em; transition: all 0.2s; border-radius: 2px;
+}
+.tool-btn:hover { border-color: var(--ink); color: var(--ink); }
+
+/* ===== Tab导航 ===== */
+.tab-nav {
+  max-width: 1400px; margin: 1.5rem auto 0; display: flex; gap: 0;
+  border-bottom: 2px solid var(--line); overflow-x: auto;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none;
+}
+.tab-nav::-webkit-scrollbar { display: none; }
+.tab-btn {
+  padding: 0.8rem 1.5rem; font-family: 'Noto Serif SC', serif; font-size: 0.9rem;
+  color: var(--muted); border: none; background: none; cursor: pointer;
+  border-bottom: 3px solid transparent; margin-bottom: -2px; white-space: nowrap;
+  transition: all 0.2s; letter-spacing: 0.05em;
+}
+.tab-btn:hover { color: var(--ink); }
+.tab-btn.active { color: var(--vermillion); border-bottom-color: var(--vermillion); font-weight: 600; }
+
+/* ===== 等级横幅 ===== */
+.level-banner {
+  max-width: 1400px; margin: 1.5rem auto 0; padding: 1.5rem 2rem;
+  background: linear-gradient(135deg, var(--ink) 0%, #2d2620 100%);
+  color: var(--paper); border-radius: 2px; position: relative; overflow: hidden;
+  display: grid; grid-template-columns: auto 1fr auto; gap: 2rem; align-items: center;
+  box-shadow: var(--shadow-deep);
+}
+.level-banner::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(circle at 10% 50%, rgba(184, 148, 90, 0.15) 0%, transparent 40%),
+    radial-gradient(circle at 90% 50%, rgba(176, 58, 46, 0.1) 0%, transparent 40%);
+  pointer-events: none;
+}
+.level-badge {
+  width: 80px; height: 80px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  color: var(--ink); font-family: 'Noto Serif SC', serif; font-weight: 900;
+  box-shadow: 0 4px 20px rgba(184, 148, 90, 0.4); position: relative; z-index: 1;
+}
+.level-badge-num { font-size: 2rem; line-height: 1; font-family: 'JetBrains Mono', monospace; }
+.level-badge-label { font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; margin-top: 2px; }
+.level-info { position: relative; z-index: 1; min-width: 0; }
+.level-title { font-family: 'ZCOOL XiaoWei', serif; font-size: 1.5rem; margin-bottom: 0.3rem; color: var(--gold); letter-spacing: 0.05em; }
+.level-subtitle { font-size: 0.85rem; color: rgba(245, 239, 228, 0.7); margin-bottom: 0.8rem; }
+.xp-bar { height: 6px; background: rgba(245, 239, 228, 0.1); border-radius: 3px; overflow: hidden; }
+.xp-fill { height: 100%; background: linear-gradient(90deg, var(--gold) 0%, var(--vermillion-light) 100%); border-radius: 3px; transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 0 12px rgba(184, 148, 90, 0.5); }
+.xp-text { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: rgba(245, 239, 228, 0.6); margin-top: 0.4rem; letter-spacing: 0.1em; }
+.streak-display { text-align: center; position: relative; z-index: 1; padding: 0 1rem; border-left: 1px solid rgba(245, 239, 228, 0.2); }
+.streak-num { font-family: 'JetBrains Mono', monospace; font-size: 3rem; font-weight: 700; color: var(--vermillion-light); line-height: 1; text-shadow: 0 0 20px rgba(212, 87, 74, 0.3); }
+.streak-label { font-size: 0.7rem; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(245, 239, 228, 0.6); margin-top: 0.4rem; }
+
+/* ===== 智能提示 ===== */
+.smart-tip {
+  max-width: 1400px; margin: 1rem auto 0; padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, rgba(184, 148, 90, 0.1) 0%, rgba(184, 148, 90, 0.03) 100%);
+  border-left: 3px solid var(--gold); border-radius: 2px; font-size: 0.9rem;
+  color: var(--ink); display: flex; align-items: flex-start; gap: 0.8rem; line-height: 1.6;
+}
+.smart-tip-icon { font-family: 'ZCOOL XiaoWei', serif; font-size: 1.5rem; color: var(--gold-dark); flex-shrink: 0; line-height: 1; }
+.smart-tip-text strong { color: var(--vermillion); }
+
+/* ===== 主体 ===== */
+.main { max-width: 1400px; margin: 0 auto; padding: 2rem; }
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+
+/* ===== 卡片 ===== */
+.card {
+  background: rgba(255, 252, 245, 0.6); border: 1px solid var(--line);
+  padding: 1.8rem; border-radius: 2px; position: relative;
+  backdrop-filter: blur(8px); transition: all 0.3s;
+}
+.card:hover { box-shadow: var(--shadow-soft); border-color: var(--line-strong); }
+.card-full { grid-column: 1 / -1; }
+.card-title {
+  font-family: 'ZCOOL XiaoWei', serif; font-size: 1.3rem; color: var(--ink);
+  margin-bottom: 1.2rem; display: flex; align-items: center; gap: 0.8rem; letter-spacing: 0.05em;
+}
+.card-title::before { content: ''; width: 4px; height: 18px; background: var(--vermillion); display: inline-block; }
+.card-title-cn { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--muted); letter-spacing: 0.2em; text-transform: uppercase; margin-left: auto; font-weight: 400; }
+
+/* ===== 今日打卡 ===== */
+.today-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 0.8rem; }
+.check-item {
+  border: 1px solid var(--line); padding: 0.9rem; cursor: pointer;
+  transition: all 0.25s; background: var(--paper); position: relative;
+  overflow: hidden; border-radius: 2px;
+}
+.check-item:hover { border-color: var(--gold); transform: translateY(-2px); box-shadow: var(--shadow-soft); }
+.check-item.checked { background: linear-gradient(135deg, var(--jade) 0%, var(--jade-light) 100%); color: var(--paper); border-color: var(--jade); }
+.check-item.checked .check-label, .check-item.checked .check-xp { color: var(--paper); }
+.check-item .check-icon { font-family: 'ZCOOL XiaoWei', serif; font-size: 1.6rem; margin-bottom: 0.3rem; display: block; color: var(--vermillion); }
+.check-item.checked .check-icon { color: var(--paper-warm); }
+.check-label { font-size: 0.85rem; color: var(--ink); margin-bottom: 0.2rem; font-weight: 600; }
+.check-xp { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--muted); letter-spacing: 0.1em; }
+.check-item.checked::after { content: '✓'; position: absolute; top: 6px; right: 8px; font-size: 1rem; color: var(--paper); font-weight: 700; }
+.check-item .check-benefit { font-size: 0.7rem; color: var(--gold-dark); margin-top: 0.3rem; line-height: 1.3; opacity: 0.85; }
+.check-item.checked .check-benefit { color: rgba(245,239,228,0.8); }
+
+/* ===== 输入字段 ===== */
+.input-group { display: grid; gap: 0.8rem; }
+.input-row { display: grid; grid-template-columns: 1fr auto; gap: 0.8rem; align-items: center; }
+.input-label { font-size: 0.85rem; color: var(--ink); display: flex; align-items: center; gap: 0.5rem; }
+.input-label-hint { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--muted); letter-spacing: 0.1em; }
+
+input[type="number"], input[type="text"], textarea {
+  border: 1px solid var(--line); background: var(--paper); padding: 0.5rem 0.8rem;
+  font-family: 'Noto Serif SC', serif; font-size: 0.9rem; color: var(--ink);
+  width: 100%; border-radius: 2px; transition: border-color 0.2s; -webkit-appearance: none;
+}
+input[type="number"]:focus, input[type="text"]:focus, textarea:focus { outline: none; border-color: var(--gold); }
+input[type="number"] { width: 100px; text-align: center; font-family: 'JetBrains Mono', monospace; font-weight: 600; }
+
+/* ===== 评分 ===== */
+.rating-row { display: grid; grid-template-columns: 90px 1fr 36px; gap: 0.8rem; align-items: center; padding: 0.4rem 0; }
+.rating-label { font-size: 0.85rem; color: var(--ink); }
+.rating-bar { display: flex; gap: 3px; }
+.rating-dot { flex: 1; height: 22px; border: 1px solid var(--line); cursor: pointer; transition: all 0.15s; background: var(--paper); border-radius: 1px; }
+.rating-dot:hover { border-color: var(--gold); }
+.rating-dot.active { background: var(--vermillion); border-color: var(--vermillion); }
+.rating-dot.active.high { background: var(--jade); border-color: var(--jade); }
+.rating-value { font-family: 'JetBrains Mono', monospace; font-weight: 700; text-align: center; color: var(--ink); }
+
+/* ===== 隐私字段 ===== */
+.privacy-toggle { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--muted); cursor: pointer; text-decoration: underline; margin-left: 0.5rem; }
+.privacy-content { display: none; margin-top: 0.8rem; padding: 1rem; background: rgba(176, 58, 46, 0.05); border-left: 2px solid var(--vermillion); }
+.privacy-content.show { display: block; animation: slideDown 0.3s; }
+@keyframes slideDown { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ===== 饮食快捷 ===== */
+.meal-quick { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 0.5rem; margin-bottom: 0.8rem; }
+.meal-chip {
+  padding: 0.45rem 0.6rem; border: 1px solid var(--line); background: var(--paper);
+  cursor: pointer; font-size: 0.8rem; text-align: center; transition: all 0.2s; border-radius: 2px;
+  position: relative;
+}
+.meal-chip:hover { border-color: var(--gold); color: var(--gold-dark); }
+.meal-chip.added { background: var(--jade); color: var(--paper); border-color: var(--jade); }
+.meal-chip .meal-chip-info {
+  position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%);
+  background: var(--ink); color: var(--paper); padding: 0.6rem 0.8rem; border-radius: 4px;
+  font-size: 0.72rem; white-space: nowrap; opacity: 0; pointer-events: none;
+  transition: opacity 0.2s; z-index: 100; max-width: 200px; white-space: normal;
+  text-align: left; line-height: 1.4; box-shadow: var(--shadow-deep);
+}
+.meal-chip .meal-chip-info::after {
+  content: ''; position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
+  border: 5px solid transparent; border-top-color: var(--ink);
+}
+.meal-chip:hover .meal-chip-info { opacity: 1; pointer-events: auto; }
+
+/* ===== 食材知识卡片 ===== */
+.food-knowledge-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.8rem; }
+.food-card {
+  border: 1px solid var(--line); padding: 1rem; border-radius: 4px;
+  background: var(--paper); cursor: pointer; transition: all 0.3s;
+  position: relative; overflow: hidden;
+}
+.food-card:hover { border-color: var(--gold); transform: translateY(-3px); box-shadow: var(--shadow-soft); }
+.food-card-icon { font-size: 2rem; margin-bottom: 0.5rem; display: block; }
+.food-card-name { font-size: 0.95rem; font-weight: 700; color: var(--ink); margin-bottom: 0.3rem; }
+.food-card-category { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; color: var(--muted); letter-spacing: 0.1em; margin-bottom: 0.4rem; }
+.food-card-benefit { font-size: 0.75rem; color: var(--gold-dark); line-height: 1.4; }
+.food-card-tag {
+  position: absolute; top: 8px; right: 8px; font-size: 0.6rem;
+  padding: 0.15rem 0.4rem; border-radius: 2px; font-family: 'JetBrains Mono', monospace;
+}
+.tag-spleen { background: rgba(184, 148, 90, 0.15); color: var(--gold-dark); }
+.tag-kidney { background: rgba(26, 22, 18, 0.1); color: var(--ink); }
+.tag-male { background: rgba(176, 58, 46, 0.1); color: var(--vermillion); }
+.tag-skin { background: rgba(90, 122, 90, 0.15); color: var(--jade); }
+.tag-veg { background: rgba(74, 111, 165, 0.1); color: var(--blue); }
+
+/* ===== 今日食谱推荐 ===== */
+.recipe-card {
+  background: linear-gradient(135deg, rgba(184, 148, 90, 0.08) 0%, rgba(90, 122, 90, 0.05) 100%);
+  border: 1px solid var(--gold); border-radius: 4px; padding: 1.5rem; margin-bottom: 1rem;
+}
+.recipe-meal-title { font-family: 'ZCOOL XiaoWei', serif; font-size: 1.1rem; color: var(--vermillion); margin-bottom: 0.5rem; }
+.recipe-content { font-size: 0.9rem; line-height: 1.8; color: var(--ink); }
+.recipe-benefit { font-size: 0.8rem; color: var(--jade); margin-top: 0.5rem; padding: 0.5rem; background: rgba(90, 122, 90, 0.08); border-radius: 2px; line-height: 1.5; }
+
+/* ===== 每日一学 ===== */
+.daily-learn {
+  background: linear-gradient(135deg, var(--ink) 0%, #2d2620 100%);
+  color: var(--paper); padding: 1.5rem; border-radius: 4px; position: relative;
+  overflow: hidden; margin-bottom: 1rem;
+}
+.daily-learn::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(circle at 80% 20%, rgba(184, 148, 90, 0.2) 0%, transparent 50%);
+  pointer-events: none;
+}
+.daily-learn-label { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; letter-spacing: 0.3em; color: var(--gold); margin-bottom: 0.8rem; position: relative; z-index: 1; }
+.daily-learn-title { font-family: 'ZCOOL XiaoWei', serif; font-size: 1.3rem; color: var(--paper); margin-bottom: 0.5rem; position: relative; z-index: 1; }
+.daily-learn-content { font-size: 0.9rem; line-height: 1.8; color: rgba(245, 239, 228, 0.85); position: relative; z-index: 1; }
+.daily-learn-btn { margin-top: 1rem; background: var(--gold); color: var(--ink); border: none; padding: 0.5rem 1rem; font-family: 'Noto Serif SC', serif; font-size: 0.8rem; cursor: pointer; border-radius: 2px; position: relative; z-index: 1; transition: all 0.2s; }
+.daily-learn-btn:hover { background: var(--paper); }
+
+/* ===== 补充剂打卡 ===== */
+.supplement-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.8rem; }
+.supplement-item {
+  border: 1px solid var(--line); padding: 0.8rem; border-radius: 4px;
+  background: var(--paper); cursor: pointer; transition: all 0.2s; text-align: center;
+}
+.supplement-item:hover { border-color: var(--purple); transform: translateY(-2px); }
+.supplement-item.taken { background: linear-gradient(135deg, var(--purple) 0%, #9a7aaa 100%); color: var(--paper); border-color: var(--purple); }
+.supplement-item.taken .supplement-dose, .supplement-item.taken .supplement-benefit { color: rgba(245,239,228,0.8); }
+.supplement-name { font-size: 0.9rem; font-weight: 700; margin-bottom: 0.2rem; }
+.supplement-dose { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--muted); }
+.supplement-benefit { font-size: 0.7rem; color: var(--gold-dark); margin-top: 0.3rem; line-height: 1.3; }
+
+/* ===== 90天进度 ===== */
+.progress-90 { margin-top: 1rem; }
+.progress-90-bar { height: 12px; background: rgba(26, 22, 18, 0.08); border-radius: 6px; overflow: hidden; position: relative; }
+.progress-90-fill { height: 100%; background: linear-gradient(90deg, var(--jade) 0%, var(--gold) 50%, var(--vermillion) 100%); border-radius: 6px; transition: width 0.8s; }
+.progress-90-markers { display: flex; justify-content: space-between; margin-top: 0.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--muted); }
+.progress-90-phase { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
+.phase-card { padding: 1rem; border: 1px solid var(--line); border-radius: 4px; text-align: center; }
+.phase-card.current { border-color: var(--gold); background: rgba(184, 148, 90, 0.08); }
+.phase-card.completed { border-color: var(--jade); background: rgba(90, 122, 90, 0.08); }
+.phase-card-title { font-size: 0.85rem; font-weight: 700; margin-bottom: 0.3rem; }
+.phase-card-desc { font-size: 0.72rem; color: var(--muted); line-height: 1.4; }
+
+/* ===== 知识小测验 ===== */
+.quiz-card {
+  background: linear-gradient(135deg, rgba(122, 90, 138, 0.1) 0%, rgba(74, 111, 165, 0.05) 100%);
+  border: 1px solid var(--purple); border-radius: 4px; padding: 1.5rem;
+}
+.quiz-question { font-size: 1rem; font-weight: 600; margin-bottom: 1rem; color: var(--ink); line-height: 1.6; }
+.quiz-options { display: grid; gap: 0.5rem; }
+.quiz-option {
+  padding: 0.7rem 1rem; border: 1px solid var(--line); border-radius: 4px;
+  cursor: pointer; transition: all 0.2s; font-size: 0.9rem;
+}
+.quiz-option:hover { border-color: var(--purple); background: rgba(122, 90, 138, 0.05); }
+.quiz-option.correct { background: rgba(90, 122, 90, 0.15); border-color: var(--jade); color: var(--jade); }
+.quiz-option.wrong { background: rgba(176, 58, 46, 0.1); border-color: var(--vermillion); color: var(--vermillion); }
+.quiz-option.selected { border-width: 2px; }
+.quiz-explanation { margin-top: 1rem; padding: 1rem; background: rgba(184, 148, 90, 0.1); border-radius: 4px; font-size: 0.85rem; line-height: 1.6; display: none; }
+.quiz-explanation.show { display: block; animation: slideDown 0.3s; }
+.quiz-next-btn { margin-top: 1rem; background: var(--purple); color: var(--paper); border: none; padding: 0.5rem 1.2rem; font-family: 'Noto Serif SC', serif; cursor: pointer; border-radius: 2px; font-size: 0.85rem; }
+
+/* ===== 统计数据 ===== */
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.stat-card { background: var(--paper); border: 1px solid var(--line); padding: 1rem; text-align: center; border-radius: 2px; transition: all 0.3s; }
+.stat-card:hover { border-color: var(--gold); }
+.stat-card-label { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--muted); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 0.5rem; }
+.stat-card-value { font-family: 'JetBrains Mono', monospace; font-size: 1.5rem; font-weight: 700; color: var(--ink); line-height: 1; }
+.stat-card-unit { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--muted); margin-left: 0.2rem; }
+.stat-card-trend { font-size: 0.7rem; margin-top: 0.3rem; font-family: 'JetBrains Mono', monospace; }
+.trend-up { color: var(--jade); }
+.trend-down { color: var(--vermillion); }
+.trend-flat { color: var(--muted); }
+
+/* ===== 日历 ===== */
+.calendar { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 0.8rem; }
+.calendar-day {
+  aspect-ratio: 1; border: 1px solid var(--line); border-radius: 2px;
+  cursor: pointer; transition: all 0.2s; background: var(--paper);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--muted);
+}
+.calendar-day:hover { transform: scale(1.05); border-color: var(--gold); z-index: 1; }
+.calendar-day.has-data-1 { background: rgba(90, 122, 90, 0.2); }
+.calendar-day.has-data-2 { background: rgba(90, 122, 90, 0.45); color: var(--paper); }
+.calendar-day.has-data-3 { background: var(--jade); color: var(--paper); }
+.calendar-day.today { border-color: var(--vermillion); border-width: 2px; font-weight: 700; color: var(--vermillion); }
+.calendar-day.today.has-data-3 { color: var(--paper); }
+
+/* ===== 图表 ===== */
+.chart-wrap { background: var(--paper); border: 1px solid var(--line); padding: 1.2rem; border-radius: 2px; }
+.chart-title { font-size: 0.85rem; color: var(--ink); margin-bottom: 0.8rem; display: flex; justify-content: space-between; align-items: center; }
+.chart-title-mono { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--muted); letter-spacing: 0.2em; }
+canvas { width: 100% !important; height: 180px !important; }
+
+/* ===== 周报 ===== */
+.weekly-report { background: linear-gradient(135deg, rgba(184, 148, 90, 0.08) 0%, rgba(176, 58, 46, 0.04) 100%); border: 1px solid var(--gold); border-radius: 2px; padding: 1.5rem; }
+.weekly-title { font-family: 'ZCOOL XiaoWei', serif; font-size: 1.1rem; color: var(--vermillion); margin-bottom: 1rem; letter-spacing: 0.1em; }
+.weekly-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 0.8rem; margin-bottom: 1rem; }
+.weekly-stat { background: rgba(255,252,245,0.6); padding: 0.8rem; border-radius: 2px; border: 1px solid var(--line); }
+.weekly-stat-label { font-size: 0.7rem; color: var(--muted); margin-bottom: 0.3rem; font-family: 'JetBrains Mono', monospace; letter-spacing: 0.1em; }
+.weekly-stat-value { font-size: 1.2rem; color: var(--ink); font-family: 'JetBrains Mono', monospace; font-weight: 700; }
+.weekly-comment { font-size: 0.95rem; line-height: 1.8; color: var(--ink); font-style: italic; padding: 1rem; background: rgba(255,252,245,0.5); border-left: 3px solid var(--vermillion); margin-top: 0.8rem; }
+
+/* ===== 成就 ===== */
+.achievements { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.8rem; }
+.achievement { border: 1px solid var(--line); padding: 1rem 0.6rem; text-align: center; background: var(--paper); border-radius: 2px; transition: all 0.3s; opacity: 0.4; }
+.achievement.unlocked { opacity: 1; border-color: var(--gold); background: linear-gradient(135deg, rgba(184, 148, 90, 0.1) 0%, rgba(184, 148, 90, 0.02) 100%); }
+.achievement-icon { font-family: 'ZCOOL XiaoWei', serif; font-size: 2rem; color: var(--gold-dark); line-height: 1; margin-bottom: 0.5rem; display: block; }
+.achievement.unlocked .achievement-icon { color: var(--gold); }
+.achievement-name { font-size: 0.8rem; color: var(--ink); margin-bottom: 0.2rem; font-weight: 600; }
+.achievement-desc { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; color: var(--muted); letter-spacing: 0.05em; line-height: 1.3; }
+
+/* ===== 按钮 ===== */
+.btn { background: var(--ink); color: var(--paper); border: none; padding: 0.7rem 1.5rem; font-family: 'Noto Serif SC', serif; font-size: 0.9rem; cursor: pointer; transition: all 0.2s; letter-spacing: 0.05em; border-radius: 2px; }
+.btn:hover { background: var(--vermillion); transform: translateY(-1px); }
+.btn-secondary { background: transparent; color: var(--ink); border: 1px solid var(--line-strong); }
+.btn-secondary:hover { background: var(--paper-warm); color: var(--ink); }
+.btn-save { width: 100%; margin-top: 1.2rem; padding: 0.9rem; background: linear-gradient(135deg, var(--vermillion) 0%, var(--vermillion-light) 100%); font-weight: 600; font-size: 1rem; }
+.btn-save:hover { background: linear-gradient(135deg, #8b2e25 0%, var(--vermillion) 100%); }
+
+/* ===== Toast ===== */
+.toast { position: fixed; bottom: 2rem; right: 2rem; background: var(--ink); color: var(--paper); padding: 1rem 1.5rem; border-radius: 2px; font-family: 'Noto Serif SC', serif; font-size: 0.9rem; transform: translateX(120%); transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1); z-index: 1000; box-shadow: var(--shadow-deep); max-width: 320px; }
+.toast.show { transform: translateX(0); }
+.toast-xp { color: var(--gold); font-family: 'JetBrains Mono', monospace; font-weight: 700; margin-left: 0.5rem; }
+
+/* ===== 照片 ===== */
+.photo-section { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.8rem; }
+.photo-slot { aspect-ratio: 3/4; border: 2px dashed var(--line-strong); border-radius: 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; transition: all 0.2s; background: var(--paper); position: relative; overflow: hidden; }
+.photo-slot:hover { border-color: var(--gold); background: rgba(184, 148, 90, 0.05); }
+.photo-slot.has-photo { border-style: solid; border-color: var(--gold); }
+.photo-slot img { width: 100%; height: 100%; object-fit: cover; border-radius: 2px; }
+.photo-slot-icon { font-family: 'ZCOOL XiaoWei', serif; font-size: 2rem; color: var(--muted); margin-bottom: 0.3rem; }
+.photo-slot-label { font-size: 0.75rem; color: var(--muted); text-align: center; }
+.photo-slot-delete { position: absolute; top: 4px; right: 4px; width: 24px; height: 24px; background: rgba(0,0,0,0.6); color: white; border: none; border-radius: 50%; cursor: pointer; font-size: 0.8rem; display: none; }
+.photo-slot.has-photo .photo-slot-delete { display: block; }
+
+/* ===== 章节标题 ===== */
+.section-divider { grid-column: 1 / -1; text-align: center; margin: 2rem 0 0.5rem; position: relative; }
+.section-divider-text { font-family: 'ZCOOL XiaoWei', serif; font-size: 1.2rem; color: var(--muted); background: var(--paper); padding: 0 1.5rem; position: relative; z-index: 1; letter-spacing: 0.3em; }
+.section-divider::before { content: ''; position: absolute; top: 50%; left: 20%; right: 20%; height: 1px; background: var(--line); }
+
+/* ===== 模态 ===== */
+.modal-backdrop { position: fixed; inset: 0; background: rgba(26, 22, 18, 0.6); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; z-index: 100; padding: 2rem; }
+.modal-backdrop.show { display: flex; }
+.modal { background: var(--paper); border-radius: 4px; max-width: 560px; width: 100%; padding: 2rem; box-shadow: var(--shadow-deep); position: relative; max-height: 80vh; overflow-y: auto; }
+.modal-title { font-family: 'ZCOOL XiaoWei', serif; font-size: 1.8rem; color: var(--ink); margin-bottom: 0.5rem; text-align: center; }
+.modal-icon { font-family: 'ZCOOL XiaoWei', serif; font-size: 4rem; color: var(--gold); margin-bottom: 1rem; text-align: center; }
+.modal-msg { color: var(--muted); margin-bottom: 1.5rem; line-height: 1.8; text-align: center; }
+.modal-actions { display: flex; gap: 0.8rem; justify-content: center; margin-top: 1rem; }
+.modal-close { position: absolute; top: 1rem; right: 1rem; width: 32px; height: 32px; border: none; background: transparent; cursor: pointer; font-size: 1.5rem; color: var(--muted); }
+
+/* ===== 食材详情模态 ===== */
+.food-detail-modal .modal { max-width: 480px; }
+.food-detail-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.food-detail-icon { font-size: 3rem; }
+.food-detail-name { font-family: 'ZCOOL XiaoWei', serif; font-size: 1.5rem; }
+.food-detail-cat { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--muted); }
+.food-detail-benefits { margin: 1rem 0; }
+.food-detail-benefits li { margin-bottom: 0.5rem; font-size: 0.9rem; line-height: 1.6; padding-left: 0.5rem; border-left: 3px solid var(--gold); margin-left: 0; list-style: none; }
+.food-detail-usage { background: rgba(90, 122, 90, 0.08); padding: 1rem; border-radius: 4px; font-size: 0.85rem; line-height: 1.6; }
+.food-detail-usage-title { font-weight: 700; color: var(--jade); margin-bottom: 0.3rem; }
+
+/* ===== 日详情 ===== */
+.day-detail { text-align: left; }
+.day-detail-row { display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px dashed var(--line); }
+.day-detail-row:last-child { border-bottom: none; }
+.day-detail-label { font-size: 0.85rem; color: var(--muted); }
+.day-detail-value { font-size: 0.85rem; color: var(--ink); font-weight: 600; text-align: right; max-width: 60%; }
+
+/* ===== 印章 ===== */
+.seal { position: absolute; top: 1rem; right: 1rem; width: 40px; height: 40px; border: 2px solid var(--vermillion); border-radius: 2px; display: flex; align-items: center; justify-content: center; transform: rotate(-8deg); font-family: 'ZCOOL XiaoWei', serif; font-size: 0.85rem; color: var(--vermillion); opacity: 0.4; letter-spacing: -1px; line-height: 1; text-align: center; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 768px) {
+  html { font-size: 14px; }
+  .header { padding: 1.5rem 1rem 1rem; }
+  .grid { grid-template-columns: 1fr; gap: 1rem; }
+  .card { padding: 1.2rem; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .level-banner { grid-template-columns: auto 1fr; padding: 1.2rem; gap: 1rem; }
+  .streak-display { grid-column: 1 / -1; border-left: none; border-top: 1px solid rgba(245,239,228,0.2); padding-top: 1rem; padding-left: 0; display: flex; align-items: center; justify-content: center; gap: 1rem; }
+  .streak-num { font-size: 2rem; }
+  .header-inner { flex-direction: column; align-items: flex-start; }
+  .header-meta { flex-wrap: wrap; gap: 1rem; }
+  .main { padding: 1rem; }
+  .level-badge { width: 60px; height: 60px; }
+  .level-badge-num { font-size: 1.5rem; }
+  .level-title { font-size: 1.2rem; }
+  .today-grid { grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
+  .check-item { padding: 0.7rem; }
+  .check-item .check-icon { font-size: 1.3rem; }
+  .check-label { font-size: 0.8rem; }
+  .rating-row { grid-template-columns: 70px 1fr 30px; gap: 0.5rem; }
+  .rating-dot { height: 18px; }
+  .photo-section { grid-template-columns: repeat(2, 1fr); }
+  .food-knowledge-grid { grid-template-columns: repeat(2, 1fr); }
+  .supplement-grid { grid-template-columns: repeat(2, 1fr); }
+  .progress-90-phase { grid-template-columns: 1fr; }
+  .tab-btn { padding: 0.6rem 1rem; font-size: 0.8rem; }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-zh">养生纪元</div>
+      <div class="brand-en">REGENESIS · 31</div>
+    </div>
+    <div class="header-meta">
+      <div class="header-meta-item">
+        <span class="header-meta-label">今日</span>
+        <span class="header-meta-value" id="todayDate">—</span>
+      </div>
+      <div class="header-meta-item">
+        <span class="header-meta-label">已坚持</span>
+        <span class="header-meta-value" id="totalDays">0</span>
+      </div>
+      <div class="header-meta-item">
+        <span class="header-meta-label">总XP</span>
+        <span class="header-meta-value" id="totalXP">0</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <button class="tool-btn" id="exportBtn">导出数据</button>
+    <button class="tool-btn" id="importBtn">导入数据</button>
+    <button class="tool-btn" id="notifyBtn">开启提醒</button>
+    <button class="tool-btn" id="aboutBtn">关于</button>
+    <button class="tool-btn" id="resetBtn" style="color: var(--vermillion); border-color: rgba(176,58,46,0.3);">清空数据</button>
+    <input type="file" id="importFile" accept=".json" style="display:none">
+  </div>
+
+  <!-- Tab导航 -->
+  <nav class="tab-nav">
+    <button class="tab-btn active" data-tab="daily">今日打卡</button>
+    <button class="tab-btn" data-tab="knowledge">食材百科</button>
+    <button class="tab-btn" data-tab="recipe">今日食谱</button>
+    <button class="tab-btn" data-tab="supplement">补充剂</button>
+    <button class="tab-btn" data-tab="stats">数据趋势</button>
+    <button class="tab-btn" data-tab="achievement">成就殿堂</button>
+  </nav>
+
+  <div class="level-banner">
+    <div class="level-badge">
+      <span class="level-badge-num" id="levelNum">1</span>
+      <span class="level-badge-label">LV</span>
+    </div>
+    <div class="level-info">
+      <div class="level-title" id="levelTitle">初入江湖</div>
+      <div class="level-subtitle" id="levelDesc">养生之路,始于足下</div>
+      <div class="xp-bar"><div class="xp-fill" id="xpFill" style="width: 0%"></div></div>
+      <div class="xp-text" id="xpText">0 / 100 XP · 距下一级 100</div>
+    </div>
+    <div class="streak-display">
+      <div class="streak-num" id="streakNum">0</div>
+      <div class="streak-label">连续打卡</div>
+    </div>
+  </div>
+
+  <div class="smart-tip" id="smartTip" style="display:none;">
+    <span class="smart-tip-icon">智</span>
+    <div class="smart-tip-text" id="smartTipText"></div>
+  </div>
+</header>
+
+<main class="main">
+
+<!-- ==================== TAB 1: 今日打卡 ==================== -->
+<div class="tab-content active" id="tab-daily">
+  <div class="grid">
+
+    <!-- 每日一学 -->
+    <section class="card card-full">
+      <div class="daily-learn" id="dailyLearn">
+        <div class="daily-learn-label">DAILY KNOWLEDGE</div>
+        <div class="daily-learn-title" id="dailyLearnTitle">加载中...</div>
+        <div class="daily-learn-content" id="dailyLearnContent"></div>
+        <button class="daily-learn-btn" id="nextLearnBtn">换一条</button>
+      </div>
+    </section>
+
+    <!-- 周报 -->
+    <section class="card card-full" id="weeklyReportCard" style="display:none;">
+      <div class="card-title">本周战报<span class="card-title-cn">WEEKLY · REVIEW</span></div>
+      <div class="weekly-report" id="weeklyReport"></div>
+    </section>
+
+    <!-- 今日打卡 -->
+    <section class="card card-full">
+      <div class="card-title">今日打卡<span class="card-title-cn">DAILY · CHECK-IN</span></div>
+      <p style="font-size:0.8rem; color:var(--muted); margin-bottom:0.8rem;">点击打卡项查看功效说明，长按可标记完成</p>
+      <div class="today-grid" id="todayChecks"></div>
+    </section>
+
+    <div class="section-divider"><span class="section-divider-text">身 · 体 · 数 · 据</span></div>
+
+    <!-- 基础数据 -->
+    <section class="card">
+      <div class="card-title">基础指标<span class="card-title-cn">VITALS</span></div>
+      <div class="input-group">
+        <div class="input-row">
+          <span class="input-label">体重 <span class="input-label-hint">kg</span></span>
+          <input type="number" step="0.1" id="weight" placeholder="--">
+        </div>
+        <div class="input-row">
+          <span class="input-label">睡眠时长 <span class="input-label-hint">hours</span></span>
+          <input type="number" step="0.1" id="sleep" placeholder="--">
+        </div>
+        <div class="input-row">
+          <span class="input-label">饮水量 <span class="input-label-hint">ml</span></span>
+          <input type="number" step="100" id="water" placeholder="--">
+        </div>
+        <div class="input-row">
+          <span class="input-label">蛋黄数量 <span class="input-label-hint">个 · 别给猫!</span></span>
+          <input type="number" step="1" id="yolk" placeholder="0">
+        </div>
+        <div class="input-row">
+          <span class="input-label">训练类型</span>
+          <input type="text" id="training" placeholder="羽毛球/胸肩/休息" style="width: 180px;">
+        </div>
+      </div>
+    </section>
+
+    <!-- 状态自评 -->
+    <section class="card">
+      <div class="card-title">状态自评<span class="card-title-cn">STATE · 1-10</span></div>
+      <div class="rating-row"><span class="rating-label">精力</span><div class="rating-bar" data-field="energy"></div><span class="rating-value" id="energyVal">-</span></div>
+      <div class="rating-row"><span class="rating-label">情绪</span><div class="rating-bar" data-field="mood"></div><span class="rating-value" id="moodVal">-</span></div>
+      <div class="rating-row"><span class="rating-label">专注力</span><div class="rating-bar" data-field="focus"></div><span class="rating-value" id="focusVal">-</span></div>
+      <div class="rating-row"><span class="rating-label">皮肤状态</span><div class="rating-bar" data-field="skin"></div><span class="rating-value" id="skinVal">-</span></div>
+      <div class="rating-row"><span class="rating-label">面部浮肿</span><div class="rating-bar" data-field="puffy"></div><span class="rating-value" id="puffyVal">-</span></div>
+      <div class="rating-row"><span class="rating-label">掉发感受</span><div class="rating-bar" data-field="hair"></div><span class="rating-value" id="hairVal">-</span></div>
+      <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed var(--line);">
+        <span class="privacy-toggle" id="privacyToggle">▸ 男性专项(隐私字段)</span>
+        <div class="privacy-content" id="privacyContent">
+          <div class="rating-row"><span class="rating-label">晨勃</span><div class="rating-bar" data-field="morning"></div><span class="rating-value" id="morningVal">-</span></div>
+          <div class="rating-row"><span class="rating-label">性欲</span><div class="rating-bar" data-field="libido"></div><span class="rating-value" id="libidoVal">-</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 饮食记录 -->
+    <section class="card card-full">
+      <div class="card-title">饮食记录<span class="card-title-cn">MEALS · TODAY</span></div>
+      <p style="font-size:0.8rem; color:var(--muted); margin-bottom:0.5rem;">悬停/长按食材查看功效</p>
+      <div class="meal-quick" id="mealQuick"></div>
+      <textarea id="mealNote" rows="3" placeholder="今天具体吃了什么、加餐、或其他备注..."></textarea>
+      <div style="display:flex; align-items:center; gap:1rem; margin-top: 0.8rem; flex-wrap: wrap;">
+        <label style="display:flex; align-items:center; gap:0.5rem; cursor:pointer;">
+          <input type="checkbox" id="cheatMeal"> <span style="font-size:0.9rem;">今天有放纵餐</span>
+        </label>
+        <span style="font-size:0.8rem; color:var(--muted); font-family:'JetBrains Mono',monospace;">(每周1次正常,别愧疚)</span>
+      </div>
+    </section>
+
+    <!-- 一句话日记 -->
+    <section class="card card-full">
+      <div class="card-title">一句话日记<span class="card-title-cn">DIARY · ONE LINE</span></div>
+      <textarea class="diary-input" id="diary" placeholder="今天最值得记住的一句话、一个感受、或一件小事..." style="width:100%; padding:0.8rem; border:1px solid var(--line); background:var(--paper); font-family:'Noto Serif SC',serif; font-size:0.95rem; min-height:70px; resize:vertical; font-style:italic;"></textarea>
+    </section>
+
+    <!-- 照片记录 -->
+    <section class="card card-full">
+      <div class="card-title">今日影像<span class="card-title-cn">PHOTO · PROGRESS</span></div>
+      <div style="font-size: 0.8rem; color: var(--muted); margin-bottom: 0.8rem;">每隔一周拍一张正面 / 皮肤 / 发际线对比照</div>
+      <div class="photo-section">
+        <div class="photo-slot" data-photo="face"><div class="photo-slot-icon">面</div><div class="photo-slot-label">面部</div><button class="photo-slot-delete" onclick="event.stopPropagation(); deletePhoto('face')">×</button></div>
+        <div class="photo-slot" data-photo="hair"><div class="photo-slot-icon">发</div><div class="photo-slot-label">发际线</div><button class="photo-slot-delete" onclick="event.stopPropagation(); deletePhoto('hair')">×</button></div>
+        <div class="photo-slot" data-photo="body"><div class="photo-slot-icon">体</div><div class="photo-slot-label">体态</div><button class="photo-slot-delete" onclick="event.stopPropagation(); deletePhoto('body')">×</button></div>
+        <div class="photo-slot" data-photo="other"><div class="photo-slot-icon">他</div><div class="photo-slot-label">其他</div><button class="photo-slot-delete" onclick="event.stopPropagation(); deletePhoto('other')">×</button></div>
+      </div>
+      <input type="file" id="photoInput" accept="image/*" capture="user" style="display:none">
+    </section>
+
+    <!-- 知识小测验 -->
+    <section class="card card-full">
+      <div class="card-title">养生小测验<span class="card-title-cn">QUIZ · LEARN</span></div>
+      <div class="quiz-card" id="quizCard"></div>
+    </section>
+
+    <button class="btn btn-save card-full" id="saveBtn">保存今日记录 · 获取经验</button>
+
+    <!-- 90天进度 -->
+    <section class="card card-full">
+      <div class="card-title">90天行动计划<span class="card-title-cn">90-DAY PLAN</span></div>
+      <div class="progress-90" id="progress90"></div>
+    </section>
+
+  </div>
+</div>
+
+<!-- ==================== TAB 2: 食材百科 ==================== -->
+<div class="tab-content" id="tab-knowledge">
+  <div class="grid">
+    <section class="card card-full">
+      <div class="card-title">食材功效百科<span class="card-title-cn">FOOD · KNOWLEDGE</span></div>
+      <p style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem;">点击任意食材卡片查看详细功效，边吃边学，自然养成习惯</p>
+      <!-- 分类筛选 -->
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:1.2rem;" id="foodCategoryFilter"></div>
+      <div class="food-knowledge-grid" id="foodKnowledgeGrid"></div>
+    </section>
+  </div>
+</div>
+
+<!-- ==================== TAB 3: 今日食谱 ==================== -->
+<div class="tab-content" id="tab-recipe">
+  <div class="grid">
+    <section class="card card-full">
+      <div class="card-title">今日推荐食谱<span class="card-title-cn">TODAY · RECIPE</span></div>
+      <p style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem;">根据两周轮换食谱自动推荐，每道菜标注养生功效</p>
+      <div id="todayRecipe"></div>
+    </section>
+    <section class="card card-full">
+      <div class="card-title">全周通用规则<span class="card-title-cn">WEEKLY · RULES</span></div>
+      <div id="weeklyRules"></div>
+    </section>
+  </div>
+</div>
+
+<!-- ==================== TAB 4: 补充剂 ==================== -->
+<div class="tab-content" id="tab-supplement">
+  <div class="grid">
+    <section class="card card-full">
+      <div class="card-title">今日补充剂打卡<span class="card-title-cn">SUPPLEMENTS · CHECK</span></div>
+      <p style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem;">点击标记已服用，每月成本约100-200元</p>
+      <div class="supplement-grid" id="supplementGrid"></div>
+    </section>
+    <section class="card card-full">
+      <div class="card-title">购买建议<span class="card-title-cn">BUYING · GUIDE</span></div>
+      <div style="font-size:0.9rem; line-height:1.8; color:var(--ink);">
+        <p>京东/淘宝/iHerb，选大品牌：<strong>GNC、Now Foods、Doctor's Best、Swisse、汤臣倍健</strong></p>
+        <p style="margin-top:0.5rem; color:var(--vermillion);">别买微商货和不知名品牌。补充剂是锦上添花，食补为主。</p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ==================== TAB 5: 数据趋势 ==================== -->
+<div class="tab-content" id="tab-stats">
+  <div class="grid">
+    <section class="card card-full">
+      <div class="card-title">关键数据<span class="card-title-cn">KEY METRICS · 7D AVG</span></div>
+      <div class="stats-grid">
+        <div class="stat-card"><div class="stat-card-label">体重</div><div class="stat-card-value"><span id="avgWeight">--</span><span class="stat-card-unit">kg</span></div><div class="stat-card-trend" id="trendWeight">—</div></div>
+        <div class="stat-card"><div class="stat-card-label">平均睡眠</div><div class="stat-card-value"><span id="avgSleep">--</span><span class="stat-card-unit">h</span></div><div class="stat-card-trend" id="trendSleep">—</div></div>
+        <div class="stat-card"><div class="stat-card-label">平均精力</div><div class="stat-card-value"><span id="avgEnergy">--</span><span class="stat-card-unit">/10</span></div><div class="stat-card-trend" id="trendEnergy">—</div></div>
+        <div class="stat-card"><div class="stat-card-label">蛋黄合计</div><div class="stat-card-value"><span id="totalYolk">--</span><span class="stat-card-unit">个</span></div><div class="stat-card-trend trend-flat">7日累计</div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="chart-wrap"><div class="chart-title">体重趋势<span class="chart-title-mono">14D</span></div><canvas id="chartWeight"></canvas></div>
+    </section>
+    <section class="card">
+      <div class="chart-wrap"><div class="chart-title">睡眠趋势<span class="chart-title-mono">14D</span></div><canvas id="chartSleep"></canvas></div>
+    </section>
+    <section class="card">
+      <div class="chart-wrap"><div class="chart-title">状态雷达<span class="chart-title-mono">7D AVG</span></div><canvas id="chartRadar"></canvas></div>
+    </section>
+    <section class="card">
+      <div class="chart-wrap"><div class="chart-title">男性活力<span class="chart-title-mono">14D · 隐私</span></div><canvas id="chartVitality"></canvas></div>
+    </section>
+
+    <section class="card card-full">
+      <div class="card-title">打卡日历<span class="card-title-cn">CALENDAR · 30D</span></div>
+      <div class="calendar" id="calendar"></div>
+    </section>
+  </div>
+</div>
+
+<!-- ==================== TAB 6: 成就殿堂 ==================== -->
+<div class="tab-content" id="tab-achievement">
+  <div class="grid">
+    <section class="card card-full">
+      <div class="card-title">成就殿堂<span class="card-title-cn">ACHIEVEMENTS</span></div>
+      <div class="achievements" id="achievements"></div>
+    </section>
+  </div>
+</div>
+
+</main>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<!-- 升级模态 -->
+<div class="modal-backdrop" id="levelUpModal">
+  <div class="modal"><div class="seal">升级</div><div class="modal-icon">㊗</div><div class="modal-title">境界提升</div><div class="modal-msg" id="levelUpMsg"></div><div class="modal-actions"><button class="btn" onclick="closeModal('levelUpModal')">继续修行</button></div></div>
+</div>
+
+<!-- 日详情模态 -->
+<div class="modal-backdrop" id="dayDetailModal">
+  <div class="modal"><button class="modal-close" onclick="closeModal('dayDetailModal')">×</button><div class="modal-title" id="dayDetailDate">—</div><div class="day-detail" id="dayDetailContent"></div></div>
+</div>
+
+<!-- 重置确认 -->
+<div class="modal-backdrop" id="resetModal">
+  <div class="modal"><div class="modal-icon" style="color: var(--vermillion);">⚠</div><div class="modal-title">清空所有数据?</div><div class="modal-msg">这个操作不可恢复,所有记录、等级、成就都将归零。建议先用"导出数据"备份。</div><div class="modal-actions"><button class="btn btn-secondary" onclick="closeModal('resetModal')">取消</button><button class="btn" style="background: var(--vermillion);" onclick="confirmReset()">确认清空</button></div></div>
+</div>
+
+<!-- 关于 -->
+<div class="modal-backdrop" id="aboutModal">
+  <div class="modal"><button class="modal-close" onclick="closeModal('aboutModal')">×</button><div class="modal-title">关于「养生纪元」</div><div class="modal-msg" style="text-align: left; line-height: 2;">
+    <strong>这是为31岁的你定制的逆生长打卡系统</strong><br><br>
+    核心思路:<br>· 每日小目标 → 即时反馈 → 长期变化<br>· 数据存在你浏览器本地,不会上传<br>· 定期导出JSON备份,换设备也不丢<br><br>
+    <strong>增强功能</strong><br>· 食材百科：点击即看功效，边吃边学<br>· 今日食谱：两周轮换自动推荐<br>· 补充剂打卡：独立追踪模块<br>· 知识测验：加深记忆<br>· 90天进度：可视化阶段目标<br><br>
+    <strong>记住</strong>:做到70%就够了,完美主义本身就是内耗。<br><br>
+    <em style="color: var(--gold-dark);">慢慢来,身体会回报你。</em>
+  </div><div class="modal-actions"><button class="btn" onclick="closeModal('aboutModal')">开始修行</button></div></div>
+</div>
+
+<!-- 食材详情模态 -->
+<div class="modal-backdrop food-detail-modal" id="foodDetailModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('foodDetailModal')">×</button>
+    <div id="foodDetailContent"></div>
+  </div>
+</div>
+
+<script>
+// ============ 食材知识库 ============
+const FOOD_DATABASE = [
+  // 健脾祛湿类
+  { name: '山药', icon: '🥔', category: '健脾祛湿', tag: 'spleen',
+    benefits: ['脾肾双补，健脾胃', '补肺气，增强免疫', '几乎无禁忌，可天天吃', '富含黏液蛋白，保护胃黏膜'],
+    usage: '蒸着吃最好，电饭锅蒸15分钟。铁棍山药药用价值更高。' },
+  { name: '茯苓', icon: '🍄', category: '健脾祛湿', tag: 'spleen',
+    benefits: ['健脾安神，改善焦虑', '利水祛湿，消除浮肿', '不寒不热，任何体质都适合', '助眠效果显著'],
+    usage: '每天5-15克打粉冲水或入粥，也可做茯苓饼。' },
+  { name: '炒薏米', icon: '🌾', category: '健脾祛湿', tag: 'spleen',
+    benefits: ['利水祛湿效果强', '健脾止泻', '炒过寒性减弱更养胃', '美白祛斑'],
+    usage: '必须用炒薏米（生的太寒），配赤小豆煮水是经典祛湿方。' },
+  { name: '赤小豆', icon: '🫘', category: '健脾祛湿', tag: 'spleen',
+    benefits: ['利水消肿强于红豆', '排毒祛湿', '富含B族维生素', '改善面部浮肿'],
+    usage: '长条形是赤小豆，圆的是红豆。经典搭配：赤小豆+炒薏米煮水。' },
+  { name: '芡实', icon: '🫛', category: '健脾祛湿', tag: 'spleen',
+    benefits: ['水中人参', '健脾止泻固肾', '容易拉肚子的人首选', '收涩固精'],
+    usage: '经典四神汤：芡实+莲子+山药+茯苓，一周喝一次。' },
+  { name: '白扁豆', icon: '🫘', category: '健脾祛湿', tag: 'spleen',
+    benefits: ['健脾化湿', '夏天和湿气重时首选', '解暑和胃'],
+    usage: '必须炒熟，生的有毒！可入粥或煮汤。' },
+  { name: '莲子', icon: '🪷', category: '健脾祛湿', tag: 'spleen',
+    benefits: ['养心安神', '健脾止泻', '固肾涩精', '改善失眠'],
+    usage: '买去芯的（芯苦寒），配桂圆红枣安神效果好。' },
+
+  // 补肾乌发类
+  { name: '黑芝麻', icon: '⚫', category: '补肾乌发', tag: 'kidney',
+    benefits: ['乌发效果显著', '润肠通便', '补钙（含钙量比牛奶高）', '抗氧化延缓衰老', '富含维生素E'],
+    usage: '必须炒熟打粉才能吸收，每天10-15克。五黑粉里有。' },
+  { name: '黑豆', icon: '🫘', category: '补肾乌发', tag: 'kidney',
+    benefits: ['黑色入肾经典', '补肾乌发', '富含异黄酮', '优质植物蛋白', '抗氧化'],
+    usage: '打豆浆或醋泡黑豆，也可炖汤。' },
+  { name: '黑米', icon: '🍚', category: '补肾乌发', tag: 'kidney',
+    benefits: ['富含花青素和铁', '改善血色和皮肤', '补肾暖胃', '抗氧化'],
+    usage: '替代部分白米煮饭，需提前浸泡2小时。' },
+  { name: '核桃', icon: '🥜', category: '补肾乌发', tag: 'kidney',
+    benefits: ['补脑乌发', '富含ω-3脂肪酸', '维生素E抗氧化', '改善记忆力'],
+    usage: '每天2-3颗，别多（热量高）。生吃营养保留最好。' },
+  { name: '桑葚干', icon: '🫐', category: '补肾乌发', tag: 'kidney',
+    benefits: ['补肝肾', '乌发生发', '花青素抗氧化', '改善白发脱发'],
+    usage: '当零食嚼着吃，或泡水、入粥。' },
+  { name: '枸杞', icon: '🔴', category: '补肾乌发', tag: 'kidney',
+    benefits: ['养肝明目', '滋阴补肾', '玉米黄质护眼', '提升免疫力'],
+    usage: '每天嚼20粒，别泡水（花青素溶水里就浪费了）。' },
+  { name: '板栗', icon: '🌰', category: '补肾乌发', tag: 'kidney',
+    benefits: ['补肾强筋骨', '健脾养胃', '孙思邈推荐的补肾食物'],
+    usage: '晨起生嚼3-5颗效果最好，但热量高（10颗≈半碗饭）。' },
+  { name: '韭菜', icon: '🥬', category: '补肾乌发', tag: 'kidney',
+    benefits: ['温补肝肾', '民间叫"起阳草"', '富含纤维促消化', '杀菌消炎'],
+    usage: '每周1-2次，炒蛋或炒虾仁。' },
+
+  // 男性功能关键营养
+  { name: '生蚝/牡蛎', icon: '🦪', category: '男性营养', tag: 'male',
+    benefits: ['锌之王，直接提升睾酮', '一打生蚝够补一周锌', '富含精氨酸', '改善精子质量'],
+    usage: '必须蒸熟别生吃，蒜蓉蒸最佳。每周1-2次。' },
+  { name: '三文鱼', icon: '🐟', category: '男性营养', tag: 'male',
+    benefits: ['维D + ω-3双buff', '维D水平直接关联睾酮', '抗炎降皮质醇', 'EPA+DHA护心脑'],
+    usage: '每周2-3次，煎或蒸都好。沙丁鱼也是好选择。' },
+  { name: '牛肉', icon: '🥩', category: '男性营养', tag: 'male',
+    benefits: ['铁+锌+蛋白质三合一', '力量训练黄金搭档', '肌酸含量高', '提升运动表现'],
+    usage: '每周2-3次，瘦牛肉最好。配维C蔬菜铁吸收更好。' },
+  { name: '虾/贝类', icon: '🦐', category: '男性营养', tag: 'male',
+    benefits: ['锌+精氨酸', '精氨酸合成一氧化氮', '改善勃起功能', '低脂高蛋白'],
+    usage: '一周吃2-3次，白灼虾、蒜蓉蒸扇贝都好。' },
+  { name: '南瓜籽', icon: '🎃', category: '男性营养', tag: 'male',
+    benefits: ['植物锌之王', '健身人士零食首选', '保护前列腺', '富含镁和蛋白质'],
+    usage: '每天一小把15-20g，原味最好。' },
+  { name: '全蛋', icon: '🥚', category: '男性营养', tag: 'male',
+    benefits: ['胆固醇是睾酮原料', '蛋黄含生物素护发', '卵磷脂护大脑', '维D+A+E+K全有', '性价比最高的营养食物'],
+    usage: '每天2-3个全蛋，蛋黄一定自己吃！别给猫！' },
+
+  // 滋阴润肤类
+  { name: '银耳', icon: '🍄', category: '滋阴润肤', tag: 'skin',
+    benefits: ['平民燕窝', '植物胶质对皮肤极好', '滋阴润肺', '改善皮肤干燥'],
+    usage: '一周炖2-3次，配莲子红枣枸杞。' },
+  { name: '红枣', icon: '🫒', category: '滋阴润肤', tag: 'skin',
+    benefits: ['补气血健脾', '改善面色', '安神助眠'],
+    usage: '一天3-5颗够了（糖分高别多吃）。' },
+  { name: '蓝莓', icon: '🫐', category: '滋阴润肤', tag: 'skin',
+    benefits: ['花青素之王', '抗氧化护肤', '改善视力', '保护血管和大脑'],
+    usage: '每天一小把，当水果或加酸奶。' },
+  { name: '奇亚籽', icon: '🌱', category: '滋阴润肤', tag: 'skin',
+    benefits: ['ω-3+蛋白质+大量纤维', '泡水膨胀增加饱腹感', '稳定血糖'],
+    usage: '每天5-10g加豆浆或燕麦，泡10分钟再吃。' },
+
+  // 日常必备蔬菜
+  { name: '黑木耳', icon: '🍄', category: '日常蔬菜', tag: 'veg',
+    benefits: ['血管清道夫', '富含可溶性纤维和铁', '降血脂', '预防血栓'],
+    usage: '凉拌或炒，干木耳泡发后焯水。' },
+  { name: '西兰花', icon: '🥦', category: '日常蔬菜', tag: 'veg',
+    benefits: ['十字花科代表', '护肝抗炎', '萝卜硫素抗癌', '维C含量高'],
+    usage: '每天至少一份，焯水或清炒。' },
+  { name: '菠菜', icon: '🥬', category: '日常蔬菜', tag: 'veg',
+    benefits: ['铁+叶酸+镁', '改善贫血', '护眼（叶黄素）', '促进肌肉恢复'],
+    usage: '焯水去草酸再吃，凉拌或炒。' },
+  { name: '番茄', icon: '🍅', category: '日常蔬菜', tag: 'veg',
+    benefits: ['番茄红素对前列腺特别好', '抗氧化', '护心血管', '熟吃吸收更好'],
+    usage: '加点油熟吃，番茄红素吸收率提高5倍。' },
+  { name: '海带', icon: '🌊', category: '日常蔬菜', tag: 'veg',
+    benefits: ['锌+碘+可溶性纤维', '对甲状腺好', '降血脂', '促进肠道蠕动'],
+    usage: '凉拌或炖汤，每周2-3次。' },
+  { name: '菌菇类', icon: '🍄', category: '日常蔬菜', tag: 'veg',
+    benefits: ['菌菇多糖增强免疫', '低热量高蛋白', '维生素D来源', '抗肿瘤'],
+    usage: '香菇、平菇、金针菇、杏鲍菇换着吃。' },
+  { name: '秋葵', icon: '🌿', category: '日常蔬菜', tag: 'veg',
+    benefits: ['胶质蔬菜', '保护胃黏膜', '对皮肤好', '低热量高纤维'],
+    usage: '焯水凉拌或炒，保留黏液。' },
+];
+
+// ============ 两周食谱 ============
+const MEAL_PLANS = {
+  week1: [
+    { day: '周一', theme: '启动日(健脾祛湿)', meals: [
+      { type: '早餐', content: '蒸山药一段 + 全蛋2个(蛋黄自己吃!) + 五黑粉冲温牛奶300ml', benefit: '山药健脾胃，蛋黄护发提睾酮，五黑粉补肾乌发' },
+      { type: '午餐', content: '糙米饭半碗 + 清蒸鱼/白切鸡 + 西兰花 + 凉拌黑木耳', benefit: '粗粮稳血糖，白肉优质蛋白，十字花科护肝，木耳补铁清血管' },
+      { type: '加餐', content: '南瓜籽一小把 + 苹果半个', benefit: '南瓜籽补锌提睾酮，苹果膳食纤维' },
+      { type: '晚餐', content: '红豆薏米山药粥 + 清炒秋葵 + 水煮虾几只', benefit: '经典祛湿组合，虾补锌+精氨酸对功能好' }
+    ]},
+    { day: '周二', theme: '滋阴润肤日', meals: [
+      { type: '早餐', content: '蒸山药 + 全蛋2个 + 牛奶+燕麦粉', benefit: '燕麦β-葡聚糖降胆固醇，牛奶补钙' },
+      { type: '午餐', content: '杂粮饭 + 番茄炒蛋 + 蒜蓉菜心 + 紫菜豆腐汤', benefit: '番茄红素护前列腺，蛋+豆腐双蛋白' },
+      { type: '加餐', content: '无糖酸奶150g + 几颗杏仁 + 蓝莓', benefit: '益生菌肠道菌群好，蓝莓花青素' },
+      { type: '晚餐', content: '银耳莲子羹 + 清蒸鲈鱼 + 凉拌秋葵', benefit: '银耳滋阴润肺对皮肤极好，鲈鱼优质蛋白' }
+    ]},
+    { day: '周三', theme: '力量训练日(蛋白质+碳水加量)', meals: [
+      { type: '早餐', content: '蒸山药 + 全蛋3个 + 五黑粉 + 燕麦', benefit: '训练日早餐扎实，蛋白碳水都要够' },
+      { type: '午餐', content: '糙米饭 + 牛肉(80-100g) + 西兰花 + 番茄豆腐汤', benefit: '牛肉补铁补锌补肌肉，十字花科护肝' },
+      { type: '训练前', content: '黑咖啡 + 一根香蕉', benefit: '咖啡因提表现，香蕉快速供能' },
+      { type: '训练后', content: '乳清蛋白粉一勺 + 1个鸡蛋 + 半根香蕉', benefit: '黄金窗口补蛋白和碳水，促进合成' },
+      { type: '晚餐', content: '杂粮饭半碗 + 三文鱼/牛排 + 芦笋 + 紫甘蓝沙拉', benefit: '三文鱼ω-3+维D双buff，直接提睾酮' }
+    ]},
+    { day: '周四', theme: '祛湿休息日', meals: [
+      { type: '早餐', content: '蒸山药 + 全蛋2个 + 五黑粉冲牛奶', benefit: '日常基础组合，稳定营养' },
+      { type: '午餐', content: '四神汤(茯苓+芡实+莲子+山药+排骨) + 杂粮饭 + 焯青菜', benefit: '经典健脾祛湿方，湿气重的人一周必喝一次' },
+      { type: '加餐', content: '玉米一根(蒸的) + 蓝莓一小盒', benefit: '玉米膳食纤维，蓝莓抗氧化' },
+      { type: '晚餐', content: '蒸鸡腿(去皮) + 蒸南瓜+蒸紫薯 + 凉拌黑木耳', benefit: '轻负担蒸食，让肠胃休息' }
+    ]},
+    { day: '周五', theme: '补血日', meals: [
+      { type: '早餐', content: '蒸山药 + 全蛋2个 + 杂粮浆(加3颗红枣同打)', benefit: '红枣补气血，杂粮纤维好' },
+      { type: '午餐', content: '红米饭 + 猪肝瘦肉汤/菠菜炒猪肝 + 蒜蓉空心菜', benefit: '猪肝补铁王者，一周吃一次效率最高' },
+      { type: '加餐', content: '核桃3颗 + 桑葚干一小把', benefit: '核桃乌发，桑葚补肝肾' },
+      { type: '晚餐', content: '黄豆芽鸡汤(清淡版) + 杂粮饭 + 凉拌木耳', benefit: '汤水温补，鸡肉低脂蛋白' }
+    ]},
+    { day: '周六', theme: '自由日(允许一餐放松)', meals: [
+      { type: '早餐', content: '皮蛋瘦肉粥(用糙米煮) + 1个煎蛋', benefit: '睡到自然醒，放松也是养生' },
+      { type: '放松餐', content: '想吃什么吃什么：火锅/日料/粤菜湘菜都行', benefit: '心理放松也是养生的一部分，别完美主义' },
+      { type: '清淡餐', content: '杂粮粥 + 蒸蛋羹 + 白灼菜', benefit: '非放松那一餐清淡补回来' }
+    ]},
+    { day: '周日', theme: '护肝排毒日', meals: [
+      { type: '早餐', content: '蒸山药 + 全蛋2个 + 燕麦+牛奶+奇亚籽+蓝莓', benefit: '奇亚籽ω-3，蓝莓抗氧化' },
+      { type: '午餐', content: '藜麦底 + 鸡胸肉 + 牛油果 + 玉米 + 紫甘蓝 + 樱桃番茄', benefit: '牛油果好脂肪，藜麦完整蛋白，十字花科护肝' },
+      { type: '加餐', content: '绿茶 + 一小块黑巧克力(85%以上)', benefit: '茶多酚抗氧化，黑巧补镁' },
+      { type: '晚餐', content: '蒜蓉蒸鲈鱼 + 清炒西兰花 + 凉拌海带丝 + 杂粮饭', benefit: '海带补碘对甲状腺好' }
+    ]}
+  ],
+  week2: [
+    { day: '周一', theme: '五黑日(乌发重点)', meals: [
+      { type: '早餐', content: '蒸山药 + 全蛋2个 + 五黑粉25g冲温豆浆300ml + 半根香蕉', benefit: '五黑日主打补肾乌发' },
+      { type: '午餐', content: '黑米饭 + 黑豆炖排骨/黑木耳炒肉片 + 蒜蓉菜心', benefit: '黑色食物全员上岗' },
+      { type: '加餐', content: '黑芝麻丸2-3颗 + 桑葚干', benefit: '黑芝麻乌发，桑葚补肝肾' },
+      { type: '晚餐', content: '黑豆黑米粥 + 清蒸鱼 + 凉拌黑木耳', benefit: '睡前别太饱，清淡为主' }
+    ]},
+    { day: '周二', theme: '海产日(锌爆炸日)', meals: [
+      { type: '早餐', content: '蒸山药 + 全蛋2个 + 杂粮浆500ml', benefit: '日常基础组合' },
+      { type: '午餐', content: '糙米饭 + 蒜蓉粉丝蒸扇贝/白灼虾/清蒸蛤蜊 + 海带豆腐汤 + 蒜蓉芥蓝', benefit: '贝类补锌之王，直接提睾酮提性功能' },
+      { type: '加餐', content: '南瓜籽一小把 + 一个橙子', benefit: '南瓜籽补锌，橙子维C促进吸收' },
+      { type: '晚餐', content: '蛤蜊蒸蛋 + 焯西兰花 + 紫薯一小个 + 凉拌海带丝', benefit: '锌+蛋白质双重补给' }
+    ]},
+    { day: '周三', theme: '力量训练日', meals: [
+      { type: '早餐', content: '蒸山药 + 全蛋3个 + 五黑粉 + 燕麦', benefit: '训练日蛋白碳水加量' },
+      { type: '午餐', content: '杂粮饭 + 牛肉炒彩椒 + 西兰花 + 番茄豆腐汤', benefit: '牛肉+维C吸收铁更好' },
+      { type: '训练前/后', content: '训练前:咖啡+香蕉 / 训练后:乳清蛋白+1个蛋', benefit: '黄金窗口补给' },
+      { type: '晚餐', content: '藜麦饭 + 三文鱼 + 芦笋 + 牛油果', benefit: 'ω-3+优质脂肪+完整蛋白' }
+    ]},
+    { day: '周四', theme: '菌菇日', meals: [
+      { type: '早餐', content: '蒸山药 + 全蛋2个 + 牛奶+燕麦', benefit: '日常基础组合' },
+      { type: '午餐', content: '菌菇汤(香菇+杏鲍菇+金针菇+鸡肉) + 糙米饭 + 时蔬', benefit: '菌菇多糖增强免疫' },
+      { type: '加餐', content: '酸奶+亚麻籽粉一勺 + 几颗坚果', benefit: '亚麻籽必须打碎才能吸收' },
+      { type: '晚餐', content: '香菇滑鸡 + 蒜蓉金针菇 + 杂粮饭半碗', benefit: '菌菇蛋白+鸡肉蛋白' }
+    ]},
+    { day: '周五', theme: '韭菜日(传统补肾)', meals: [
+      { type: '早餐', content: '蒸山药 + 全蛋2个 + 五黑粉冲牛奶', benefit: '日常基础组合' },
+      { type: '午餐', content: '杂粮饭 + 韭菜炒虾仁/韭菜炒蛋 + 蒜蓉菜心', benefit: '韭菜+虾仁，传统起阳组合' },
+      { type: '加餐', content: '核桃3颗 + 板栗5-6颗(熟的)', benefit: '板栗补肾经典' },
+      { type: '晚餐', content: '山药栗子排骨汤 + 杂粮饭 + 焯青菜', benefit: '脾肾双补' }
+    ]},
+    { day: '周六', theme: '自由日', meals: [
+      { type: '放松餐', content: '一餐放松，其他餐清淡', benefit: '心理放松也是养生' }
+    ]},
+    { day: '周日', theme: '安神养心日', meals: [
+      { type: '早餐', content: '蒸山药 + 全蛋2个 + 桂圆红枣莲子粥', benefit: '安神养心，为新一周蓄能' },
+      { type: '午餐', content: '百合银耳炖瘦肉/百合莲子鸡汤 + 杂粮饭 + 时蔬', benefit: '百合莲子安神助眠' },
+      { type: '加餐', content: '核桃 + 一杯热牛奶', benefit: '镁+色氨酸放松神经' },
+      { type: '晚餐', content: '杂粮粥 + 蒸蛋 + 凉拌菜 + 清蒸鱼', benefit: '清淡收尾，泡脚20分钟' }
+    ]}
+  ]
+};
+
+// ============ 补充剂数据 ============
+const SUPPLEMENTS = [
+  { id: 'vitD', name: '维生素D3', dose: '2000 IU/天', benefit: '直接关联睾酮水平，中国男性普遍缺', timing: '随餐' },
+  { id: 'zinc', name: '锌', dose: '15-30mg/天', benefit: '睾酮合成关键，健身出汗流失多', timing: '随餐' },
+  { id: 'magnesium', name: '甘氨酸镁', dose: '300-400mg 睡前', benefit: '助眠+肌肉恢复+缓解焦虑', timing: '睡前' },
+  { id: 'fishOil', name: '鱼油', dose: 'EPA+DHA 1-2g/天', benefit: '抗炎+降皮质醇+护心脑', timing: '随餐' },
+  { id: 'vitB', name: '复合B族', dose: '运动日早上一颗', benefit: '能量代谢+神经稳定', timing: '早餐后' },
+  { id: 'whey', name: '乳清蛋白粉', dose: '训练后一勺', benefit: '快速补蛋白，选WPI更纯净', timing: '训练后' }
+];
+
+// ============ 每日知识库 ============
+const DAILY_KNOWLEDGE = [
+  { title: '蛋黄是睾酮的原料', content: '蛋黄中的胆固醇是合成睾酮的直接原料。新版膳食指南已取消胆固醇限制，每天2-3个全蛋完全安全。蛋黄还含卵磷脂（护脑）、生物素（防脱发）、维D（提睾酮）。' },
+  { title: '过度训练反而伤身', content: '每周训练超过10小时，皮质醇会暴涨，导致掉肌肉、伤睾酮、脱发、免疫力下降。建议每周5-6次训练，至少1-2天完全休息。' },
+  { title: '深圳湿气重，祛湿是基础', content: '湿气重会导致浮肿、疲劳、消化差。经典祛湿方：赤小豆+炒薏米煮水，或四神汤（茯苓+芡实+莲子+山药）。' },
+  { title: '黑色食物入肾经', content: '中医认为黑色食物补肾：黑芝麻、黑豆、黑米、黑木耳、桑葚。五黑粉就是这个原理。每天坚持吃，3个月看变化。' },
+  { title: '锌是男性第一矿物质', content: '锌直接参与睾酮合成，缺锌=低睾酮。最佳食物来源：生蚝、南瓜籽、牛肉、虾。健身出汗多更容易缺锌。' },
+  { title: '番茄红素保护前列腺', content: '番茄红素是最强的脂溶性抗氧化剂之一，对前列腺特别好。关键：熟吃+加油，吸收率提高5倍。' },
+  { title: '睡眠是最好的补药', content: '睡5小时一周，睾酮水平下降10-15%。23点前入睡让身体进入深度修复。甘氨酸镁+茯苓可以改善睡眠质量。' },
+  { title: '维D是被忽视的激素', content: '维D不只是维生素，更是一种激素前体。它直接影响睾酮水平、免疫力、情绪。中国男性80%以上缺乏，必须补充。' },
+  { title: '山药是脾肾双补的王者', content: '山药几乎无禁忌，可以天天吃。它健脾胃、补肺气、固肾精。铁棍山药药用价值最高，蒸着吃最好。' },
+  { title: '精氨酸改善血液循环', content: '精氨酸是合成一氧化氮(NO)的原料，NO能扩张血管改善勃起。富含精氨酸的食物：虾、贝类、南瓜籽、核桃。' },
+  { title: '银耳是平民燕窝', content: '银耳富含植物胶质，对皮肤保湿效果极好。一周炖2-3次，配莲子红枣枸杞，比贵妇护肤品实在。' },
+  { title: '十字花科蔬菜护肝', content: '西兰花、紫甘蓝、卷心菜含萝卜硫素，能激活肝脏解毒酶。每天至少一份十字花科蔬菜。' },
+  { title: '凯格尔训练提升控制力', content: '盆底肌训练不只是女性专利。每天3组×10次收缩，坚持30天就能感受到明显变化。' },
+  { title: '皮质醇是健康的隐形杀手', content: '长期高皮质醇=掉发+失眠+肥胖+低睾酮。降低皮质醇：充足睡眠、适度运动、冥想、鱼油、镁。' },
+  { title: '外食点单口诀', content: '主食：杂粮饭>糙米饭>玉米/紫薯>半碗白米饭。蛋白：清蒸鱼、白切鸡、卤牛肉。蔬菜：点2份。汤：清汤。少酱。' },
+  { title: 'ω-3脂肪酸抗炎', content: '现代人ω-6:ω-3比例严重失衡（应该1:1，实际20:1）。多吃三文鱼、亚麻籽、核桃、奇亚籽来平衡。' },
+  { title: '肠道是第二大脑', content: '肠道菌群影响情绪、免疫、甚至睾酮。保护肠道：酸奶、膳食纤维、菌菇多糖、少吃加工食品。' },
+  { title: '训练后30分钟是黄金窗口', content: '训练后30分钟内补充蛋白质+碳水，肌肉合成效率最高。一勺乳清蛋白+半根香蕉就够了。' },
+  { title: '花青素是抗衰老利器', content: '蓝莓、桑葚、黑米、紫薯都富含花青素。它能抗氧化、护血管、改善皮肤、保护大脑。' },
+  { title: '镁是被低估的矿物质', content: '镁参与300+种酶反应，缺镁=失眠+焦虑+抽筋+疲劳。食物来源：南瓜籽、黑巧克力、菠菜。睡前补甘氨酸镁效果最好。' }
+];
+
+// ============ 知识测验 ============
+const QUIZZES = [
+  { question: '以下哪种食物的锌含量最高？', options: ['鸡胸肉', '生蚝', '西兰花', '香蕉'], answer: 1, explanation: '生蚝是"锌之王"，一打生蚝就能补够一周的锌。锌直接参与睾酮合成，是男性最重要的矿物质之一。' },
+  { question: '蛋黄中哪种营养素是睾酮合成的原料？', options: ['蛋白质', '维生素C', '胆固醇', '碳水化合物'], answer: 2, explanation: '胆固醇是合成睾酮的直接原料。新版膳食指南已取消胆固醇限制，每天2-3个全蛋安全有益。' },
+  { question: '番茄怎么吃，番茄红素吸收率最高？', options: ['生吃', '榨汁', '加油熟吃', '冷冻后吃'], answer: 2, explanation: '番茄红素是脂溶性的，加油熟吃吸收率提高5倍。番茄炒蛋、番茄牛腩都是好选择。' },
+  { question: '以下哪个不是过度训练的表现？', options: ['精力充沛', '性欲下降', '掉发增多', '免疫力下降'], answer: 0, explanation: '过度训练会导致皮质醇暴涨，表现为：掉肌肉、伤睾酮、脱发、性欲下降、免疫力下降。精力充沛恰恰说明训练量合适。' },
+  { question: '深圳湿气重，经典祛湿组合是？', options: ['枸杞+红枣', '赤小豆+炒薏米', '牛肉+鸡蛋', '核桃+黑芝麻'], answer: 1, explanation: '赤小豆+炒薏米是经典祛湿方。注意要用炒薏米（生的太寒），赤小豆（长条形，不是圆的红豆）。' },
+  { question: '维生素D对男性最重要的作用是？', options: ['美白皮肤', '直接关联睾酮水平', '减肥', '增高'], answer: 1, explanation: '维D不只是维生素，更是激素前体，直接影响睾酮水平。中国男性80%以上缺乏，建议每天补充2000IU。' },
+  { question: '以下哪种食物对前列腺保护最好？', options: ['白米饭', '番茄', '面包', '牛奶'], answer: 1, explanation: '番茄红素是对前列腺保护最好的营养素之一。熟吃加油吸收更好。' },
+  { question: '黑芝麻怎么吃吸收最好？', options: ['整颗嚼着吃', '泡水喝', '炒熟打粉', '生吃'], answer: 2, explanation: '黑芝麻外壳坚硬，整颗吃几乎不吸收。必须炒熟打粉，每天10-15克，五黑粉就含有。' },
+  { question: '睡眠不足一周，睾酮会下降多少？', options: ['1-2%', '5%', '10-15%', '30%'], answer: 2, explanation: '研究显示，连续一周每天只睡5小时，睾酮水平下降10-15%。23点前入睡是最基本的养生。' },
+  { question: '精氨酸改善勃起的原理是？', options: ['补充睾酮', '合成一氧化氮扩张血管', '增加肌肉', '提高心率'], answer: 1, explanation: '精氨酸是合成一氧化氮(NO)的原料，NO能扩张血管改善血液循环。富含精氨酸：虾、贝类、南瓜籽。' },
+  { question: '四神汤的四味药材是？', options: ['枸杞+红枣+桂圆+莲子', '茯苓+芡实+莲子+山药', '黑豆+黑米+黑芝麻+核桃', '当归+黄芪+党参+白术'], answer: 1, explanation: '四神汤：茯苓+芡实+莲子+山药，是经典健脾祛湿方。湿气重的人一周必喝一次。' },
+  { question: '以下哪个习惯最伤睾酮？', options: ['每天吃蛋黄', '适度力量训练', '熬夜', '吃坚果'], answer: 2, explanation: '熬夜是男性健康头号杀手。睡眠不足直接降低睾酮、升高皮质醇、加速脱发。' },
+];
+
+// ============ 食材功效提示（用于饮食快捷按钮） ============
+const MEAL_CHIP_BENEFITS = {
+  '蒸山药': '脾肾双补，天天吃都行',
+  '糙米饭': '稳血糖，比白米营养高3倍',
+  '杂粮浆': '纤维+B族，肠道好帮手',
+  '五黑粉': '补肾乌发，黑色食物精华',
+  '清蒸鱼': '优质蛋白+ω-3，低脂',
+  '牛肉': '铁+锌+蛋白质，提睾酮',
+  '鸡胸肉': '最纯净的蛋白质来源',
+  '虾': '锌+精氨酸，改善血液循环',
+  '牡蛎': '锌之王，一打够补一周',
+  '黑芝麻': '乌发+补钙+抗氧化',
+  '银耳': '平民燕窝，皮肤保湿',
+  '木耳': '血管清道夫，补铁',
+  '西兰花': '十字花科，护肝抗炎',
+  '菠菜': '铁+叶酸+镁，促肌肉恢复',
+  '南瓜籽': '植物锌王，护前列腺',
+  '核桃': '补脑乌发，ω-3丰富',
+  '蓝莓': '花青素之王，抗氧化',
+  '酸奶': '益生菌，肠道第二大脑'
+};
+
+// ============ 打卡项（增强版带功效） ============
+const CHECK_ITEMS = [
+  { id: 'yolk', name: '吃蛋黄', icon: '黄', xp: 10, desc: '+10 XP', benefit: '胆固醇→睾酮原料，生物素→防脱发' },
+  { id: 'shanyao', name: '蒸山药', icon: '薯', xp: 8, desc: '+8 XP', benefit: '脾肾双补，可天天吃' },
+  { id: 'wuhei', name: '五黑粉', icon: '黑', xp: 6, desc: '+6 XP', benefit: '黑色入肾，补肾乌发' },
+  { id: 'veg', name: '蔬菜500g', icon: '蔬', xp: 10, desc: '+10 XP', benefit: '纤维+维生素，深色占一半' },
+  { id: 'protein', name: '蛋白质', icon: '蛋', xp: 8, desc: '+8 XP', benefit: '肌肉修复，每kg体重1.5-2g' },
+  { id: 'nuts', name: '坚果一把', icon: '坚', xp: 5, desc: '+5 XP', benefit: 'ω-3+维E+镁，15-20g' },
+  { id: 'fruit', name: '水果一份', icon: '果', xp: 5, desc: '+5 XP', benefit: '花青素+维C，200-300g' },
+  { id: 'noLate', name: '23点前睡', icon: '眠', xp: 20, desc: '+20 XP', benefit: '睾酮修复的黄金时间' },
+  { id: 'workout', name: '运动', icon: '动', xp: 12, desc: '+12 XP', benefit: '力量训练刺激睾酮分泌' },
+  { id: 'kegel', name: '凯格尔训练', icon: '盆', xp: 10, desc: '+10 XP', benefit: '盆底肌控制力，3组×10次' },
+  { id: 'sunshine', name: '晒太阳', icon: '阳', xp: 5, desc: '+5 XP', benefit: '皮肤合成维D→提睾酮' },
+  { id: 'supplement', name: '补充剂', icon: '丹', xp: 8, desc: '+8 XP', benefit: '维D+锌+镁+鱼油' },
+  { id: 'meditation', name: '冥想/写日记', icon: '静', xp: 8, desc: '+8 XP', benefit: '降皮质醇，减少内耗' },
+  { id: 'noPorn', name: '无色情内容', icon: '净', xp: 10, desc: '+10 XP', benefit: '保护多巴胺敏感度' },
+  { id: 'water', name: '喝水1.5L+', icon: '水', xp: 5, desc: '+5 XP', benefit: '温水，代谢排毒基础' },
+  { id: 'goji', name: '枸杞20粒', icon: '杞', xp: 5, desc: '+5 XP', benefit: '养肝明目，嚼着吃别泡水' }
+];
+
+const MEAL_CHIPS = [
+  '蒸山药', '糙米饭', '杂粮浆', '五黑粉', '清蒸鱼', '牛肉',
+  '鸡胸肉', '虾', '牡蛎', '黑芝麻', '银耳', '木耳',
+  '西兰花', '菠菜', '南瓜籽', '核桃', '蓝莓', '酸奶'
+];
+
+const LEVELS = [
+  { lvl: 1, xp: 0, title: '初入江湖', desc: '养生之路,始于足下' },
+  { lvl: 2, xp: 100, title: '渐入佳境', desc: '坚持初见成效' },
+  { lvl: 3, xp: 250, title: '小有所成', desc: '习惯开始扎根' },
+  { lvl: 4, xp: 500, title: '气血充盈', desc: '身体在回应你' },
+  { lvl: 5, xp: 850, title: '体魄初成', desc: '由内而外的改变' },
+  { lvl: 6, xp: 1300, title: '神清气爽', desc: '同事开始问你' },
+  { lvl: 7, xp: 1900, title: '精力旺盛', desc: '20岁的状态回来了' },
+  { lvl: 8, xp: 2700, title: '内外兼修', desc: '皮肤紧致 头发茂密' },
+  { lvl: 9, xp: 3800, title: '气定神闲', desc: '看起来年轻10岁' },
+  { lvl: 10, xp: 5200, title: '返璞归真', desc: '生命力的源头' },
+  { lvl: 11, xp: 7000, title: '炉火纯青', desc: '同龄人的传说' },
+  { lvl: 12, xp: 9500, title: '逆生长', desc: '逆天改命之境' }
+];
+
+const ACHIEVEMENTS = [
+  { id: 'first_day', name: '初心', icon: '一', desc: '完成首次打卡', check: (s) => s.totalDays >= 1 },
+  { id: 'streak_3', name: '三日坚持', icon: '三', desc: '连续打卡3天', check: (s) => s.streak >= 3 },
+  { id: 'streak_7', name: '一周如一日', icon: '七', desc: '连续打卡7天', check: (s) => s.streak >= 7 },
+  { id: 'streak_30', name: '月度修行者', icon: '卅', desc: '连续打卡30天', check: (s) => s.streak >= 30 },
+  { id: 'streak_100', name: '百日筑基', icon: '百', desc: '连续打卡100天', check: (s) => s.streak >= 100 },
+  { id: 'yolk_50', name: '蛋黄战士', icon: '黄', desc: '累计吃50个蛋黄', check: (s) => s.totalYolks >= 50 },
+  { id: 'yolk_200', name: '蛋黄大师', icon: '皇', desc: '累计200个蛋黄', check: (s) => s.totalYolks >= 200 },
+  { id: 'sleep_7', name: '良眠者', icon: '眠', desc: '7天平均睡眠≥7h', check: (s) => s.avgSleep7 >= 7 },
+  { id: 'no_late_10', name: '早睡达人', icon: '夜', desc: '累计10次23点前睡', check: (s) => s.noLateCount >= 10 },
+  { id: 'xp_500', name: '小成', icon: '伍', desc: '累计500 XP', check: (s) => s.totalXP >= 500 },
+  { id: 'xp_2000', name: '精进', icon: '贰', desc: '累计2000 XP', check: (s) => s.totalXP >= 2000 },
+  { id: 'xp_5000', name: '宗师', icon: '宗', desc: '累计5000 XP', check: (s) => s.totalXP >= 5000 },
+  { id: 'energy_high', name: '元气满满', icon: '气', desc: '精力7天平均≥8', check: (s) => s.avgEnergy7 >= 8 },
+  { id: 'no_cheat_14', name: '自律者', icon: '律', desc: '14天无放纵餐', check: (s) => s.noCheatStreak >= 14 },
+  { id: 'workout_20', name: '健身达人', icon: '力', desc: '累计20次运动打卡', check: (s) => s.workoutCount >= 20 },
+  { id: 'photo_first', name: '影像初记', icon: '影', desc: '首次上传记录照', check: (s) => s.hasPhoto },
+  { id: 'diary_30', name: '笔耕不辍', icon: '笔', desc: '写满30篇日记', check: (s) => s.diaryCount >= 30 },
+  { id: 'quiz_10', name: '学霸', icon: '学', desc: '答对10道测验', check: (s) => s.quizCorrect >= 10 }
+];
+
+// ============ 状态 ============
+let state = {
+  records: {},
+  totalXP: 0,
+  streak: 0,
+  lastDate: null,
+  unlockedAchievements: [],
+  currentRatings: {},
+  currentMeals: [],
+  currentChecks: {},
+  currentSupplements: {},
+  photos: {},
+  lastWeeklyReport: null,
+  quizCorrect: 0,
+  quizAnswered: [],
+  startDate: null
+};
+
+let currentPhotoSlot = null;
+
+// ============ 基础工具 ============
+function loadState() {
+  try {
+    const saved = localStorage.getItem('regenesis_state_v2');
+    if (saved) { state = { ...state, ...JSON.parse(saved) }; }
+    else {
+      const oldSaved = localStorage.getItem('regenesis_state');
+      if (oldSaved) { state = { ...state, ...JSON.parse(oldSaved) }; }
+    }
+  } catch (e) { console.error(e); }
+}
+
+function saveState() {
+  try { localStorage.setItem('regenesis_state_v2', JSON.stringify(state)); }
+  catch (e) { if (e.name === 'QuotaExceededError') toast('存储空间已满,请导出备份'); }
+}
+
+function getTodayKey() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+
+function formatDate(d) { return `${d.getFullYear()}/${String(d.getMonth()+1).padStart(2,'0')}/${String(d.getDate()).padStart(2,'0')}`; }
+
+function openModal(id) { document.getElementById(id).classList.add('show'); }
+function closeModal(id) { document.getElementById(id).classList.remove('show'); }
+
+function toast(msg, xp = 0) {
+  const t = document.getElementById('toast');
+  t.innerHTML = msg + (xp > 0 ? `<span class="toast-xp">+${xp} XP</span>` : '');
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+
+// ============ Tab切换 ============
+function initTabs() {
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      // 切换到统计tab时重绘图表
+      if (btn.dataset.tab === 'stats') setTimeout(renderCharts, 100);
+    };
+  });
+}
+
+// ============ 每日一学 ============
+function renderDailyLearn() {
+  const dayIndex = Math.floor(Date.now() / 86400000) % DAILY_KNOWLEDGE.length;
+  showKnowledge(dayIndex);
+}
+
+function showKnowledge(index) {
+  const k = DAILY_KNOWLEDGE[index % DAILY_KNOWLEDGE.length];
+  document.getElementById('dailyLearnTitle').textContent = k.title;
+  document.getElementById('dailyLearnContent').textContent = k.content;
+}
+
+// ============ 打卡渲染 ============
+function renderChecks() {
+  const grid = document.getElementById('todayChecks');
+  grid.innerHTML = '';
+  CHECK_ITEMS.forEach(item => {
+    const div = document.createElement('div');
+    div.className = 'check-item' + (state.currentChecks[item.id] ? ' checked' : '');
+    div.innerHTML = `
+      <span class="check-icon">${item.icon}</span>
+      <div class="check-label">${item.name}</div>
+      <div class="check-xp">${item.desc}</div>
+      <div class="check-benefit">${item.benefit}</div>
+    `;
+    div.onclick = () => {
+      state.currentChecks[item.id] = !state.currentChecks[item.id];
+      renderChecks();
+    };
+    grid.appendChild(div);
+  });
+}
+
+// ============ 饮食快捷 ============
+function renderMealChips() {
+  const wrap = document.getElementById('mealQuick');
+  wrap.innerHTML = '';
+  MEAL_CHIPS.forEach(meal => {
+    const chip = document.createElement('div');
+    chip.className = 'meal-chip' + (state.currentMeals.includes(meal) ? ' added' : '');
+    const benefit = MEAL_CHIP_BENEFITS[meal] || '';
+    chip.innerHTML = `${meal}${benefit ? `<div class="meal-chip-info">${benefit}</div>` : ''}`;
+    chip.onclick = () => {
+      const i = state.currentMeals.indexOf(meal);
+      if (i >= 0) state.currentMeals.splice(i, 1);
+      else state.currentMeals.push(meal);
+      renderMealChips();
+    };
+    wrap.appendChild(chip);
+  });
+}
+
+// ============ 评分 ============
+function renderRatings() {
+  document.querySelectorAll('.rating-bar').forEach(bar => {
+    const field = bar.dataset.field;
+    bar.innerHTML = '';
+    const current = state.currentRatings[field] || 0;
+    for (let i = 1; i <= 10; i++) {
+      const dot = document.createElement('div');
+      dot.className = 'rating-dot' + (i <= current ? ' active' : '') + (i <= current && i >= 7 ? ' high' : '');
+      dot.onclick = () => { state.currentRatings[field] = i; document.getElementById(field + 'Val').textContent = i; renderRatings(); };
+      bar.appendChild(dot);
+    }
+    document.getElementById(field + 'Val').textContent = current || '-';
+  });
+}
+
+// ============ 等级 ============
+function getCurrentLevel() { let c = LEVELS[0]; for (const l of LEVELS) { if (state.totalXP >= l.xp) c = l; else break; } return c; }
+function getNextLevel() { const cur = getCurrentLevel(); return LEVELS.find(l => l.lvl > cur.lvl) || cur; }
+
+function renderLevel() {
+  const cur = getCurrentLevel(), next = getNextLevel();
+  document.getElementById('levelNum').textContent = cur.lvl;
+  document.getElementById('levelTitle').textContent = cur.title;
+  document.getElementById('levelDesc').textContent = cur.desc;
+  const xpInLevel = state.totalXP - cur.xp;
+  const xpNeeded = next.xp - cur.xp;
+  const pct = next.lvl === cur.lvl ? 100 : (xpInLevel / xpNeeded * 100);
+  document.getElementById('xpFill').style.width = pct + '%';
+  document.getElementById('xpText').textContent = next.lvl === cur.lvl
+    ? `${state.totalXP} XP · 已达最高境界`
+    : `${state.totalXP} / ${next.xp} XP · 距 ${next.title} 还需 ${next.xp - state.totalXP} XP`;
+  document.getElementById('totalXP').textContent = state.totalXP;
+  document.getElementById('streakNum').textContent = state.streak;
+}
+
+// ============ 食材百科 ============
+function renderFoodKnowledge(filterTag = 'all') {
+  const grid = document.getElementById('foodKnowledgeGrid');
+  grid.innerHTML = '';
+  const filtered = filterTag === 'all' ? FOOD_DATABASE : FOOD_DATABASE.filter(f => f.tag === filterTag);
+  filtered.forEach(food => {
+    const card = document.createElement('div');
+    card.className = 'food-card';
+    card.innerHTML = `
+      <span class="food-card-tag tag-${food.tag}">${food.category}</span>
+      <span class="food-card-icon">${food.icon}</span>
+      <div class="food-card-name">${food.name}</div>
+      <div class="food-card-benefit">${food.benefits[0]}</div>
+    `;
+    card.onclick = () => showFoodDetail(food);
+    grid.appendChild(card);
+  });
+}
+
+function renderFoodFilter() {
+  const wrap = document.getElementById('foodCategoryFilter');
+  const categories = [
+    { tag: 'all', label: '全部' },
+    { tag: 'spleen', label: '健脾祛湿' },
+    { tag: 'kidney', label: '补肾乌发' },
+    { tag: 'male', label: '男性营养' },
+    { tag: 'skin', label: '滋阴润肤' },
+    { tag: 'veg', label: '日常蔬菜' }
+  ];
+  wrap.innerHTML = '';
+  categories.forEach(cat => {
+    const btn = document.createElement('button');
+    btn.className = 'tool-btn' + (cat.tag === 'all' ? ' active' : '');
+    btn.textContent = cat.label;
+    btn.style.cssText = cat.tag === 'all' ? 'border-color:var(--ink);color:var(--ink);' : '';
+    btn.onclick = () => {
+      wrap.querySelectorAll('.tool-btn').forEach(b => { b.style.cssText = ''; b.classList.remove('active'); });
+      btn.style.cssText = 'border-color:var(--ink);color:var(--ink);';
+      btn.classList.add('active');
+      renderFoodKnowledge(cat.tag);
+    };
+    wrap.appendChild(btn);
+  });
+}
+
+function showFoodDetail(food) {
+  const content = document.getElementById('foodDetailContent');
+  content.innerHTML = `
+    <div class="food-detail-header">
+      <span class="food-detail-icon">${food.icon}</span>
+      <div>
+        <div class="food-detail-name">${food.name}</div>
+        <div class="food-detail-cat">${food.category}</div>
+      </div>
+    </div>
+    <div class="food-detail-benefits">
+      ${food.benefits.map(b => `<li>${b}</li>`).join('')}
+    </div>
+    <div class="food-detail-usage">
+      <div class="food-detail-usage-title">食用建议</div>
+      ${food.usage}
+    </div>
+  `;
+  openModal('foodDetailModal');
+}
+
+// ============ 今日食谱 ============
+function renderTodayRecipe() {
+  const wrap = document.getElementById('todayRecipe');
+  if (!state.startDate) state.startDate = getTodayKey();
+  const start = new Date(state.startDate);
+  const today = new Date(getTodayKey());
+  const diffDays = Math.floor((today - start) / 86400000);
+  const weekNum = (Math.floor(diffDays / 7) % 2) + 1;
+  const dayOfWeek = today.getDay() || 7; // 1-7
+  const weekKey = weekNum === 1 ? 'week1' : 'week2';
+  const dayPlan = MEAL_PLANS[weekKey][dayOfWeek - 1];
+
+  if (!dayPlan) { wrap.innerHTML = '<p>今天是自由日，享受生活！</p>'; return; }
+
+  let html = `<div style="margin-bottom:1rem;">
+    <span style="font-family:'ZCOOL XiaoWei',serif; font-size:1.3rem; color:var(--ink);">第${weekNum}周 · ${dayPlan.day}</span>
+    <span style="font-size:0.9rem; color:var(--gold-dark); margin-left:0.8rem;">${dayPlan.theme}</span>
+  </div>`;
+
+  dayPlan.meals.forEach(meal => {
+    html += `<div class="recipe-card">
+      <div class="recipe-meal-title">${meal.type}</div>
+      <div class="recipe-content">${meal.content}</div>
+      <div class="recipe-benefit">${meal.benefit}</div>
+    </div>`;
+  });
+
+  wrap.innerHTML = html;
+}
+
+function renderWeeklyRules() {
+  document.getElementById('weeklyRules').innerHTML = `
+    <div style="display:grid; gap:1rem;">
+      <div style="padding:1rem; border:1px solid var(--line); border-radius:4px;">
+        <div style="font-weight:700; margin-bottom:0.5rem; color:var(--vermillion);">每天必做</div>
+        <div style="font-size:0.85rem; line-height:1.8;">
+          水 1.5-2L（温水，别冰）<br>
+          蔬菜 500g（深色占一半）<br>
+          水果 200-300g（蓝莓/苹果/柚子优先）<br>
+          坚果 一小把（15-20g）<br>
+          全蛋 2-3个（蛋黄一定吃！）<br>
+          枸杞 15-20粒嚼着吃
+        </div>
+      </div>
+      <div style="padding:1rem; border:1px solid var(--line); border-radius:4px;">
+        <div style="font-weight:700; margin-bottom:0.5rem; color:var(--jade);">外食点单口诀</div>
+        <div style="font-size:0.85rem; line-height:1.8;">
+          主食：杂粮饭 > 糙米饭 > 玉米/紫薯 > 半碗白米饭<br>
+          蛋白：清蒸鱼、白切鸡、卤牛肉、虾、豆腐<br>
+          蔬菜：点2份（一份深绿叶+一份菌菇/木耳）<br>
+          汤：清汤（番茄蛋花、紫菜、冬瓜）<br>
+          少酱：糖醋汁、沙茶酱、咖喱糖油盐都高
+        </div>
+      </div>
+      <div style="padding:1rem; border:1px solid var(--line); border-radius:4px;">
+        <div style="font-weight:700; margin-bottom:0.5rem; color:var(--gold-dark);">懒人极简流程</div>
+        <div style="font-size:0.85rem; line-height:1.8;">
+          早：蒸山药 + 水煮蛋2个 + 五黑粉冲牛奶 — 15分钟<br>
+          午：公司楼下按口诀点<br>
+          晚：电饭煲一锅出 — 杂粮饭垫底+鱼/虾/鸡腿+蔬菜，一起蒸25分钟
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+// ============ 补充剂 ============
+function renderSupplements() {
+  const grid = document.getElementById('supplementGrid');
+  grid.innerHTML = '';
+  const today = getTodayKey();
+  const todayRec = state.records[today];
+  const todaySupps = todayRec && todayRec.supplements ? todayRec.supplements : (state.currentSupplements || {});
+
+  SUPPLEMENTS.forEach(supp => {
+    const div = document.createElement('div');
+    div.className = 'supplement-item' + (todaySupps[supp.id] ? ' taken' : '');
+    div.innerHTML = `
+      <div class="supplement-name">${supp.name}</div>
+      <div class="supplement-dose">${supp.dose}</div>
+      <div class="supplement-benefit">${supp.benefit}</div>
+      <div style="font-size:0.65rem; color:var(--muted); margin-top:0.3rem; font-family:'JetBrains Mono',monospace;">${supp.timing}</div>
+    `;
+    div.onclick = () => {
+      if (!state.currentSupplements) state.currentSupplements = {};
+      state.currentSupplements[supp.id] = !state.currentSupplements[supp.id];
+      renderSupplements();
+    };
+    grid.appendChild(div);
+  });
+}
+
+// ============ 90天进度 ============
+function render90DayProgress() {
+  const wrap = document.getElementById('progress90');
+  if (!state.startDate) state.startDate = getTodayKey();
+  const start = new Date(state.startDate);
+  const today = new Date();
+  const daysPassed = Math.max(0, Math.floor((today - start) / 86400000));
+  const pct = Math.min(100, (daysPassed / 90) * 100);
+
+  let phase = 1;
+  if (daysPassed > 60) phase = 3;
+  else if (daysPassed > 30) phase = 2;
+
+  wrap.innerHTML = `
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.5rem;">
+      <span style="font-family:'JetBrains Mono',monospace; font-size:1.5rem; font-weight:700; color:var(--ink);">Day ${daysPassed}</span>
+      <span style="font-family:'JetBrains Mono',monospace; font-size:0.8rem; color:var(--muted);">${pct.toFixed(0)}% / 90天</span>
+    </div>
+    <div class="progress-90-bar"><div class="progress-90-fill" style="width:${pct}%"></div></div>
+    <div class="progress-90-markers"><span>Day 0</span><span>Day 30</span><span>Day 60</span><span>Day 90</span></div>
+    <div class="progress-90-phase">
+      <div class="phase-card ${phase === 1 ? 'current' : (phase > 1 ? 'completed' : '')}">
+        <div class="phase-card-title">第1-30天：打基础</div>
+        <div class="phase-card-desc">严格执行食谱，补充剂买齐，减少训练量，23点前睡，开始凯格尔</div>
+      </div>
+      <div class="phase-card ${phase === 2 ? 'current' : (phase > 2 ? 'completed' : '')}">
+        <div class="phase-card-title">第31-60天：看变化</div>
+        <div class="phase-card-desc">晨勃恢复，精力改善，掉发减少，健身表现上升</div>
+      </div>
+      <div class="phase-card ${phase === 3 ? 'current' : ''}">
+        <div class="phase-card-title">第61-90天：稳定</div>
+        <div class="phase-card-desc">食谱成习惯，头发改善，状态焕然一新</div>
+      </div>
+    </div>
+  `;
+}
+
+// ============ 知识测验 ============
+let currentQuizIndex = 0;
+function renderQuiz() {
+  // 选一道还没答过的题
+  const unanswered = QUIZZES.filter((_, i) => !(state.quizAnswered || []).includes(i));
+  if (unanswered.length === 0) { state.quizAnswered = []; } // 全答完了重置
+  const available = QUIZZES.map((q, i) => ({ ...q, idx: i })).filter(q => !(state.quizAnswered || []).includes(q.idx));
+  if (available.length === 0) return;
+  const quiz = available[Math.floor(Math.random() * available.length)];
+  currentQuizIndex = quiz.idx;
+
+  const card = document.getElementById('quizCard');
+  card.innerHTML = `
+    <div class="quiz-question">${quiz.question}</div>
+    <div class="quiz-options">
+      ${quiz.options.map((opt, i) => `<div class="quiz-option" data-index="${i}">${opt}</div>`).join('')}
+    </div>
+    <div class="quiz-explanation" id="quizExplanation">${quiz.explanation}</div>
+    <button class="quiz-next-btn" id="quizNextBtn" style="display:none;">下一题</button>
+  `;
+
+  card.querySelectorAll('.quiz-option').forEach(opt => {
+    opt.onclick = () => {
+      if (card.querySelector('.quiz-option.selected')) return; // 已答
+      const idx = parseInt(opt.dataset.index);
+      opt.classList.add('selected');
+      if (idx === quiz.answer) {
+        opt.classList.add('correct');
+        state.quizCorrect = (state.quizCorrect || 0) + 1;
+        toast('答对了！', 3);
+        state.totalXP += 3;
+      } else {
+        opt.classList.add('wrong');
+        card.querySelectorAll('.quiz-option')[quiz.answer].classList.add('correct');
+        toast('答错了，看看解释吧');
+      }
+      if (!state.quizAnswered) state.quizAnswered = [];
+      state.quizAnswered.push(currentQuizIndex);
+      document.getElementById('quizExplanation').classList.add('show');
+      document.getElementById('quizNextBtn').style.display = 'inline-block';
+      saveState();
+      renderLevel();
+    };
+  });
+
+  document.getElementById('quizNextBtn').onclick = renderQuiz;
+}
+
+// ============ 统计 ============
+function calcStats() {
+  const records = Object.entries(state.records).sort();
+  const last7 = records.slice(-7).map(([d, r]) => r);
+  const last14 = records.slice(-14).map(([d, r]) => r);
+
+  const avg = (arr, key) => { const vals = arr.map(r => r[key]).filter(v => v != null && !isNaN(v)); return vals.length ? vals.reduce((a,b) => a+b, 0) / vals.length : null; };
+  const trend = (arr, key) => { const vals = arr.map(r => r[key]).filter(v => v != null && !isNaN(v)); if (vals.length < 2) return 0; const half = Math.floor(vals.length / 2); if (half < 1) return 0; const a1 = vals.slice(0, half).reduce((a,b)=>a+b,0)/half; const a2 = vals.slice(-half).reduce((a,b)=>a+b,0)/half; return a2 - a1; };
+
+  const setStat = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val == null ? '--' : (typeof val === 'number' ? val.toFixed(1) : val); };
+  setStat('avgWeight', avg(last7, 'weight'));
+  setStat('avgSleep', avg(last7, 'sleep'));
+  setStat('avgEnergy', avg(last7, 'energy'));
+  const totalYolk = last7.reduce((sum, r) => sum + (r.yolk || 0), 0);
+  setStat('totalYolk', totalYolk);
+
+  const setTrend = (id, delta, inverse = false) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (delta == null || Math.abs(delta) < 0.1) { el.className = 'stat-card-trend trend-flat'; el.textContent = '→ 持平'; return; }
+    const isUp = delta > 0;
+    const isGood = inverse ? !isUp : isUp;
+    el.className = 'stat-card-trend ' + (isGood ? 'trend-up' : 'trend-down');
+    el.textContent = `${isUp ? '↑' : '↓'} ${Math.abs(delta).toFixed(1)}`;
+  };
+  setTrend('trendWeight', trend(last14, 'weight'), true);
+  setTrend('trendSleep', trend(last14, 'sleep'));
+  setTrend('trendEnergy', trend(last14, 'energy'));
+}
+
+// ============ 智能提示 ============
+function renderSmartTip() {
+  const records = Object.entries(state.records).sort();
+  const last7 = records.slice(-7).map(([d, r]) => r);
+  const tipEl = document.getElementById('smartTip');
+  const textEl = document.getElementById('smartTipText');
+
+  if (records.length === 0) {
+    tipEl.style.display = 'flex';
+    textEl.innerHTML = '开始你的第一次打卡吧！点击上方的打卡项，记录今日数据。从最简单的"吃蛋黄"开始 —— <strong>记住，蛋黄是给自己吃的</strong>。';
+    return;
+  }
+
+  const tips = [];
+  const totalYolk = last7.reduce((s, r) => s + (r.yolk || 0), 0);
+  if (last7.length >= 3 && totalYolk < last7.length) tips.push('最近<strong>蛋黄吃得太少</strong>了，蛋黄是头发和睾酮的好朋友，每天2-3个全蛋。');
+
+  const sleepVals = last7.map(r => r.sleep).filter(v => v != null);
+  if (sleepVals.length >= 3) {
+    const avgSleep = sleepVals.reduce((a,b)=>a+b,0) / sleepVals.length;
+    if (avgSleep < 6.5) tips.push(`最近7天平均睡眠只有 <strong>${avgSleep.toFixed(1)}小时</strong>，睡5小时一周睾酮掉10-15%。试试睡前补镁+泡脚。`);
+  }
+
+  const energyVals = last7.map(r => r.energy).filter(v => v != null);
+  if (energyVals.length >= 3) {
+    const avgE = energyVals.reduce((a,b)=>a+b,0) / energyVals.length;
+    if (avgE < 5) tips.push('精力持续偏低，检查：睡眠够不够？训练是否过度？维D和锌有没有补？');
+  }
+
+  if (tips.length > 0) {
+    tipEl.style.display = 'flex';
+    textEl.innerHTML = tips[Math.floor(Math.random() * tips.length)];
+  } else {
+    tipEl.style.display = 'flex';
+    textEl.innerHTML = '状态不错！继续保持，<strong>做到70%就够了</strong>，完美主义本身就是内耗。';
+  }
+}
+
+// ============ 周报 ============
+function renderWeeklyReport() {
+  const now = new Date();
+  if (now.getDay() !== 0) { document.getElementById('weeklyReportCard').style.display = 'none'; return; }
+  const records = Object.entries(state.records).sort();
+  const last7 = records.slice(-7);
+  if (last7.length < 3) return;
+
+  document.getElementById('weeklyReportCard').style.display = '';
+  const data = last7.map(([d, r]) => r);
+  const avgSleep = (data.map(r=>r.sleep).filter(v=>v).reduce((a,b)=>a+b,0) / data.filter(r=>r.sleep).length || 0).toFixed(1);
+  const avgEnergy = (data.map(r=>r.energy).filter(v=>v).reduce((a,b)=>a+b,0) / data.filter(r=>r.energy).length || 0).toFixed(1);
+  const workouts = data.filter(r => r.checks && r.checks.workout).length;
+  const earlyNights = data.filter(r => r.checks && r.checks.noLate).length;
+  const yolks = data.reduce((s,r) => s + (r.yolk||0), 0);
+
+  document.getElementById('weeklyReport').innerHTML = `
+    <div class="weekly-title">本周总结</div>
+    <div class="weekly-grid">
+      <div class="weekly-stat"><div class="weekly-stat-label">平均睡眠</div><div class="weekly-stat-value">${avgSleep}h</div></div>
+      <div class="weekly-stat"><div class="weekly-stat-label">平均精力</div><div class="weekly-stat-value">${avgEnergy}/10</div></div>
+      <div class="weekly-stat"><div class="weekly-stat-label">运动次数</div><div class="weekly-stat-value">${workouts}</div></div>
+      <div class="weekly-stat"><div class="weekly-stat-label">早睡次数</div><div class="weekly-stat-value">${earlyNights}</div></div>
+      <div class="weekly-stat"><div class="weekly-stat-label">蛋黄合计</div><div class="weekly-stat-value">${yolks}</div></div>
+    </div>
+  `;
+}
+
+// ============ 图表 ============
+function drawChart(canvasId, data, opts = {}) {
+  const canvas = document.getElementById(canvasId);
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const dpr = window.devicePixelRatio || 1;
+  const rect = canvas.getBoundingClientRect();
+  canvas.width = rect.width * dpr; canvas.height = rect.height * dpr;
+  ctx.scale(dpr, dpr);
+  const W = rect.width, H = rect.height;
+  const padL = 30, padR = 10, padT = 20, padB = 25;
+  const chartW = W - padL - padR, chartH = H - padT - padB;
+  ctx.clearRect(0, 0, W, H);
+
+  const validData = data.filter(d => d.value != null && !isNaN(d.value));
+  if (validData.length === 0) { ctx.fillStyle = '#8a7f70'; ctx.font = '12px "JetBrains Mono"'; ctx.textAlign = 'center'; ctx.fillText('暂无数据', W/2, H/2); return; }
+
+  const values = validData.map(d => d.value);
+  let min = opts.min != null ? opts.min : Math.min(...values);
+  let max = opts.max != null ? opts.max : Math.max(...values);
+  if (min === max) { min -= 1; max += 1; }
+  const range = max - min; min -= range * 0.1; max += range * 0.1;
+
+  ctx.strokeStyle = 'rgba(26, 22, 18, 0.08)'; ctx.lineWidth = 1;
+  for (let i = 0; i <= 4; i++) { const y = padT + (chartH / 4) * i; ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(W - padR, y); ctx.stroke(); }
+
+  const stepX = data.length > 1 ? chartW / (data.length - 1) : 0;
+  const grad = ctx.createLinearGradient(0, padT, 0, padT + chartH);
+  grad.addColorStop(0, (opts.color || '#b8945a') + '40'); grad.addColorStop(1, (opts.color || '#b8945a') + '00');
+  ctx.fillStyle = grad; ctx.beginPath();
+  let first = true, firstX = null, lastX = null;
+  data.forEach((d, i) => { if (d.value == null) return; const x = padL + stepX * i; const y = padT + chartH - ((d.value - min) / (max - min)) * chartH; if (first) { ctx.moveTo(x, y); first = false; firstX = x; } else ctx.lineTo(x, y); lastX = x; });
+  if (lastX != null) { ctx.lineTo(lastX, padT + chartH); ctx.lineTo(firstX, padT + chartH); } ctx.closePath(); ctx.fill();
+
+  ctx.strokeStyle = opts.color || '#b8945a'; ctx.lineWidth = 2; ctx.beginPath(); first = true;
+  data.forEach((d, i) => { if (d.value == null) return; const x = padL + stepX * i; const y = padT + chartH - ((d.value - min) / (max - min)) * chartH; if (first) { ctx.moveTo(x, y); first = false; } else ctx.lineTo(x, y); });
+  ctx.stroke();
+
+  data.forEach((d, i) => { if (d.value == null) return; const x = padL + stepX * i; const y = padT + chartH - ((d.value - min) / (max - min)) * chartH; ctx.fillStyle = opts.color || '#b8945a'; ctx.beginPath(); ctx.arc(x, y, 3, 0, Math.PI * 2); ctx.fill(); });
+
+  ctx.fillStyle = '#8a7f70'; ctx.font = '9px "JetBrains Mono"'; ctx.textAlign = 'center';
+  const labelStep = Math.max(1, Math.floor(data.length / 5));
+  data.forEach((d, i) => { if (i % labelStep !== 0 && i !== data.length - 1) return; ctx.fillText(d.label, padL + stepX * i, H - 8); });
+}
+
+function drawRadar(canvasId, data) {
+  const canvas = document.getElementById(canvasId);
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const dpr = window.devicePixelRatio || 1;
+  const rect = canvas.getBoundingClientRect();
+  canvas.width = rect.width * dpr; canvas.height = rect.height * dpr;
+  ctx.scale(dpr, dpr);
+  const W = rect.width, H = rect.height;
+  const cx = W / 2, cy = H / 2;
+  const radius = Math.min(W, H) / 2 - 40;
+  ctx.clearRect(0, 0, W, H);
+  const labels = Object.keys(data), values = Object.values(data), n = labels.length;
+  if (n === 0) return;
+
+  ctx.strokeStyle = 'rgba(26, 22, 18, 0.1)';
+  for (let r = 1; r <= 5; r++) { ctx.beginPath(); for (let i = 0; i <= n; i++) { const angle = (Math.PI * 2 / n) * i - Math.PI / 2; const x = cx + Math.cos(angle) * (radius / 5 * r); const y = cy + Math.sin(angle) * (radius / 5 * r); if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y); } ctx.stroke(); }
+
+  ctx.strokeStyle = 'rgba(26, 22, 18, 0.15)';
+  for (let i = 0; i < n; i++) { const angle = (Math.PI * 2 / n) * i - Math.PI / 2; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(angle) * radius, cy + Math.sin(angle) * radius); ctx.stroke(); }
+
+  ctx.fillStyle = 'rgba(176, 58, 46, 0.25)'; ctx.strokeStyle = '#b03a2e'; ctx.lineWidth = 2;
+  ctx.beginPath();
+  values.forEach((v, i) => { const angle = (Math.PI * 2 / n) * i - Math.PI / 2; const r = (v / 10) * radius; const x = cx + Math.cos(angle) * r; const y = cy + Math.sin(angle) * r; if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y); });
+  ctx.closePath(); ctx.fill(); ctx.stroke();
+
+  ctx.fillStyle = '#1a1612'; ctx.font = '11px "Noto Serif SC"'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  labels.forEach((l, i) => { const angle = (Math.PI * 2 / n) * i - Math.PI / 2; ctx.fillText(l, cx + Math.cos(angle) * (radius + 22), cy + Math.sin(angle) * (radius + 22)); });
+}
+
+function renderCharts() {
+  const records = Object.entries(state.records).sort();
+  const last14 = records.slice(-14);
+  drawChart('chartWeight', last14.map(([d, r]) => ({ label: d.slice(5), value: r.weight })), { color: '#b03a2e' });
+  drawChart('chartSleep', last14.map(([d, r]) => ({ label: d.slice(5), value: r.sleep })), { color: '#5a7a5a', min: 4, max: 10 });
+
+  const last7 = records.slice(-7).map(([d, r]) => r);
+  const avg = (key) => { const vals = last7.map(r => r[key]).filter(v => v != null); return vals.length ? vals.reduce((a,b)=>a+b,0) / vals.length : 0; };
+  drawRadar('chartRadar', { '精力': avg('energy'), '情绪': avg('mood'), '专注': avg('focus'), '皮肤': avg('skin'), '消肿': avg('puffy'), '发量': avg('hair') });
+
+  // Vitality chart
+  const canvas = document.getElementById('chartVitality');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const dpr = window.devicePixelRatio || 1;
+  const rect = canvas.getBoundingClientRect();
+  canvas.width = rect.width * dpr; canvas.height = rect.height * dpr;
+  ctx.scale(dpr, dpr);
+  const W = rect.width, H = rect.height;
+  ctx.clearRect(0, 0, W, H);
+  const morningData = last14.map(([d, r]) => ({ label: d.slice(5), value: r.morning }));
+  const libidoData = last14.map(([d, r]) => ({ label: d.slice(5), value: r.libido }));
+  const hasData = morningData.some(d => d.value != null) || libidoData.some(d => d.value != null);
+  if (!hasData) { ctx.fillStyle = '#8a7f70'; ctx.font = '12px "JetBrains Mono"'; ctx.textAlign = 'center'; ctx.fillText('暂无数据', W/2, H/2); return; }
+
+  const padL = 30, padR = 10, padT = 20, padB = 25;
+  const chartW = W - padL - padR, chartH = H - padT - padB;
+  const stepX = last14.length > 1 ? chartW / (last14.length - 1) : 0;
+
+  ctx.strokeStyle = 'rgba(26, 22, 18, 0.08)';
+  for (let i = 0; i <= 5; i++) { const y = padT + (chartH / 5) * i; ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(W - padR, y); ctx.stroke(); }
+
+  // Morning line
+  ctx.strokeStyle = '#b8945a'; ctx.lineWidth = 2; ctx.beginPath(); let first = true;
+  morningData.forEach((d, i) => { if (d.value == null) return; const x = padL + stepX * i; const y = padT + chartH - (d.value / 10) * chartH; if (first) { ctx.moveTo(x, y); first = false; } else ctx.lineTo(x, y); }); ctx.stroke();
+  morningData.forEach((d, i) => { if (d.value == null) return; ctx.fillStyle = '#b8945a'; ctx.beginPath(); ctx.arc(padL + stepX * i, padT + chartH - (d.value / 10) * chartH, 3, 0, Math.PI*2); ctx.fill(); });
+
+  // Libido line
+  ctx.strokeStyle = '#b03a2e'; ctx.beginPath(); first = true;
+  libidoData.forEach((d, i) => { if (d.value == null) return; const x = padL + stepX * i; const y = padT + chartH - (d.value / 10) * chartH; if (first) { ctx.moveTo(x, y); first = false; } else ctx.lineTo(x, y); }); ctx.stroke();
+  libidoData.forEach((d, i) => { if (d.value == null) return; ctx.fillStyle = '#b03a2e'; ctx.beginPath(); ctx.arc(padL + stepX * i, padT + chartH - (d.value / 10) * chartH, 3, 0, Math.PI*2); ctx.fill(); });
+
+  // Legend
+  ctx.fillStyle = '#b8945a'; ctx.fillRect(padL, 4, 10, 3);
+  ctx.fillStyle = '#1a1612'; ctx.font = '10px "Noto Serif SC"'; ctx.textAlign = 'left'; ctx.fillText('晨勃', padL + 14, 10);
+  ctx.fillStyle = '#b03a2e'; ctx.fillRect(padL + 60, 4, 10, 3);
+  ctx.fillStyle = '#1a1612'; ctx.fillText('性欲', padL + 74, 10);
+}
+
+// ============ 日历 ============
+function renderCalendar() {
+  const cal = document.getElementById('calendar');
+  cal.innerHTML = '';
+  const today = new Date(), todayKey = getTodayKey();
+  for (let i = 29; i >= 0; i--) {
+    const d = new Date(today); d.setDate(today.getDate() - i);
+    const key = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+    const rec = state.records[key];
+    const div = document.createElement('div');
+    div.className = 'calendar-day';
+    if (rec) { const c = rec.checks ? Object.values(rec.checks).filter(Boolean).length : 0; if (c >= 10) div.classList.add('has-data-3'); else if (c >= 5) div.classList.add('has-data-2'); else if (c >= 1) div.classList.add('has-data-1'); }
+    if (key === todayKey) div.classList.add('today');
+    div.textContent = d.getDate();
+    if (rec) { div.onclick = () => showDayDetail(key, rec); div.style.cursor = 'pointer'; }
+    cal.appendChild(div);
+  }
+}
+
+function showDayDetail(key, rec) {
+  document.getElementById('dayDetailDate').textContent = key.replace(/-/g, '/');
+  let html = '';
+  const addRow = (label, val) => { if (val == null || val === '') return; html += `<div class="day-detail-row"><span class="day-detail-label">${label}</span><span class="day-detail-value">${val}</span></div>`; };
+  const checkCount = rec.checks ? Object.values(rec.checks).filter(Boolean).length : 0;
+  addRow('总XP', rec.xp || 0); addRow('打卡项', `${checkCount}/${CHECK_ITEMS.length}`);
+  addRow('体重', rec.weight ? rec.weight + ' kg' : null); addRow('睡眠', rec.sleep ? rec.sleep + ' h' : null);
+  addRow('饮水', rec.water ? rec.water + ' ml' : null); addRow('蛋黄', rec.yolk ? rec.yolk + ' 个' : null);
+  addRow('训练', rec.training); addRow('精力', rec.energy != null ? rec.energy + '/10' : null);
+  addRow('情绪', rec.mood != null ? rec.mood + '/10' : null);
+  addRow('饮食', rec.meals && rec.meals.length ? rec.meals.join('、') : null);
+  if (rec.diary) html += `<div style="margin-top:1rem; padding:1rem; background:rgba(184,148,90,0.1); border-left:3px solid var(--gold); font-style:italic; font-size:0.9rem;">${rec.diary}</div>`;
+  document.getElementById('dayDetailContent').innerHTML = html;
+  openModal('dayDetailModal');
+}
+
+// ============ 成就 ============
+function checkAchievements() {
+  const records = Object.values(state.records);
+  const stats = {
+    totalDays: Object.keys(state.records).length,
+    streak: state.streak,
+    totalXP: state.totalXP,
+    totalYolks: records.reduce((s, r) => s + (r.yolk || 0), 0),
+    avgSleep7: (() => { const v = records.slice(-7).map(r=>r.sleep).filter(v=>v); return v.length ? v.reduce((a,b)=>a+b,0)/v.length : 0; })(),
+    noLateCount: records.filter(r => r.checks && r.checks.noLate).length,
+    avgEnergy7: (() => { const v = records.slice(-7).map(r=>r.energy).filter(v=>v); return v.length ? v.reduce((a,b)=>a+b,0)/v.length : 0; })(),
+    noCheatStreak: (() => { const sorted = Object.entries(state.records).sort().reverse(); let s = 0; for (const [d, r] of sorted) { if (!r.cheatMeal) s++; else break; } return s; })(),
+    workoutCount: records.filter(r => r.checks && r.checks.workout).length,
+    hasPhoto: state.photos && Object.keys(state.photos).length > 0,
+    diaryCount: records.filter(r => r.diary && r.diary.trim()).length,
+    quizCorrect: state.quizCorrect || 0
+  };
+
+  const newUnlocks = [];
+  ACHIEVEMENTS.forEach(a => {
+    if (!state.unlockedAchievements.includes(a.id) && a.check(stats)) {
+      state.unlockedAchievements.push(a.id);
+      newUnlocks.push(a);
+    }
+  });
+  return newUnlocks;
+}
+
+function renderAchievements() {
+  const wrap = document.getElementById('achievements');
+  wrap.innerHTML = '';
+  ACHIEVEMENTS.forEach(a => {
+    const div = document.createElement('div');
+    div.className = 'achievement' + (state.unlockedAchievements.includes(a.id) ? ' unlocked' : '');
+    div.innerHTML = `<span class="achievement-icon">${a.icon}</span><div class="achievement-name">${a.name}</div><div class="achievement-desc">${a.desc}</div>`;
+    wrap.appendChild(div);
+  });
+}
+
+// ============ 照片 ============
+function renderPhotos() {
+  document.querySelectorAll('.photo-slot').forEach(slot => {
+    const key = slot.dataset.photo;
+    const photo = state.photos && state.photos[key];
+    const icon = slot.querySelector('.photo-slot-icon');
+    const label = slot.querySelector('.photo-slot-label');
+    const oldImg = slot.querySelector('img');
+    if (oldImg) oldImg.remove();
+    if (photo) {
+      const img = document.createElement('img'); img.src = photo;
+      slot.insertBefore(img, slot.firstChild); slot.classList.add('has-photo');
+      if (icon) icon.style.display = 'none'; if (label) label.style.display = 'none';
+    } else { slot.classList.remove('has-photo'); if (icon) icon.style.display = ''; if (label) label.style.display = ''; }
+  });
+}
+
+function deletePhoto(key) { if (confirm('删除这张照片?')) { delete state.photos[key]; saveState(); renderPhotos(); } }
+
+// ============ 保存 ============
+function save() {
+  const today = getTodayKey();
+  const existing = state.records[today] || {};
+  const record = {
+    date: today,
+    weight: parseFloat(document.getElementById('weight').value) || existing.weight || null,
+    sleep: parseFloat(document.getElementById('sleep').value) || existing.sleep || null,
+    water: parseFloat(document.getElementById('water').value) || existing.water || null,
+    yolk: parseInt(document.getElementById('yolk').value) || 0,
+    training: document.getElementById('training').value || existing.training || '',
+    ...state.currentRatings,
+    meals: [...state.currentMeals],
+    mealNote: document.getElementById('mealNote').value,
+    cheatMeal: document.getElementById('cheatMeal').checked,
+    diary: document.getElementById('diary').value,
+    checks: { ...state.currentChecks },
+    supplements: { ...state.currentSupplements }
+  };
+
+  let xpGained = 0;
+  Object.entries(record.checks).forEach(([id, checked]) => { if (checked) { const item = CHECK_ITEMS.find(c => c.id === id); if (item) xpGained += item.xp; } });
+
+  // 补充剂XP
+  const suppsTaken = Object.values(state.currentSupplements || {}).filter(Boolean).length;
+  if (suppsTaken >= 4) xpGained += 10;
+  else if (suppsTaken >= 2) xpGained += 5;
+
+  let filledFields = 0;
+  ['weight', 'sleep', 'water', 'energy', 'mood', 'focus', 'skin', 'puffy', 'hair'].forEach(f => { if (record[f] != null && record[f] !== '') filledFields++; });
+  if (filledFields >= 9) xpGained += 15;
+  else if (filledFields >= 6) xpGained += 10;
+  else if (filledFields >= 3) xpGained += 5;
+  if (record.diary && record.diary.trim()) xpGained += 5;
+
+  if (existing.xp) state.totalXP -= existing.xp;
+  record.xp = xpGained;
+  const oldLevel = getCurrentLevel();
+  state.records[today] = record;
+  state.totalXP += xpGained;
+
+  // 计算连续打卡
+  const sortedDates = Object.keys(state.records).sort();
+  let streak = 0;
+  const todayDate = new Date(today);
+  for (let i = sortedDates.length - 1; i >= 0; i--) {
+    const diff = Math.floor((todayDate - new Date(sortedDates[i])) / 86400000);
+    if (diff === streak) streak++; else break;
+  }
+  state.streak = streak;
+  if (!state.startDate) state.startDate = today;
+
+  const newUnlocks = checkAchievements();
+  saveState();
+  const newLevel = getCurrentLevel();
+
+  renderLevel(); renderCalendar(); renderAchievements(); calcStats(); renderSmartTip(); renderWeeklyReport(); render90DayProgress();
+  if (document.querySelector('.tab-btn[data-tab="stats"]').classList.contains('active')) renderCharts();
+
+  if (newLevel.lvl > oldLevel.lvl) {
+    document.getElementById('levelUpMsg').innerHTML = `境界提升至 <strong style="color:var(--vermillion); font-size:1.2em;">Lv.${newLevel.lvl}</strong><br><br><strong style="font-size:1.3em; color:var(--gold-dark);">${newLevel.title}</strong><br><br><em style="color:var(--muted);">${newLevel.desc}</em>`;
+    openModal('levelUpModal');
+  } else { toast('今日记录已保存！', xpGained); }
+
+  newUnlocks.forEach((a, i) => { setTimeout(() => toast(`成就解锁：${a.name}`, 0), 1000 * (i + 1)); });
+}
+
+// ============ 加载今日 ============
+function loadToday() {
+  const today = getTodayKey();
+  const rec = state.records[today];
+  ['weight', 'sleep', 'water', 'yolk', 'training', 'mealNote', 'diary'].forEach(f => { const el = document.getElementById(f); if (el) el.value = ''; });
+  document.getElementById('cheatMeal').checked = false;
+
+  if (!rec) { state.currentRatings = {}; state.currentMeals = []; state.currentChecks = {}; state.currentSupplements = {}; return; }
+  if (rec.weight) document.getElementById('weight').value = rec.weight;
+  if (rec.sleep) document.getElementById('sleep').value = rec.sleep;
+  if (rec.water) document.getElementById('water').value = rec.water;
+  if (rec.yolk) document.getElementById('yolk').value = rec.yolk;
+  if (rec.training) document.getElementById('training').value = rec.training;
+  if (rec.mealNote) document.getElementById('mealNote').value = rec.mealNote;
+  if (rec.diary) document.getElementById('diary').value = rec.diary;
+  if (rec.cheatMeal) document.getElementById('cheatMeal').checked = rec.cheatMeal;
+
+  state.currentRatings = {};
+  ['energy', 'mood', 'focus', 'skin', 'puffy', 'hair', 'morning', 'libido'].forEach(f => { if (rec[f] != null) state.currentRatings[f] = rec[f]; });
+  state.currentMeals = rec.meals ? [...rec.meals] : [];
+  state.currentChecks = rec.checks ? {...rec.checks} : {};
+  state.currentSupplements = rec.supplements ? {...rec.supplements} : {};
+}
+
+// ============ 导入导出 ============
+function exportData() {
+  const blob = new Blob([JSON.stringify({ version: 3, exportedAt: new Date().toISOString(), state }, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+  a.download = `养生纪元_备份_${getTodayKey()}.json`;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  toast('数据已导出');
+}
+
+function importData(file) {
+  const reader = new FileReader();
+  reader.onload = (e) => {
+    try {
+      const data = JSON.parse(e.target.result);
+      if (data.state && confirm('确认导入数据?这会覆盖当前所有数据')) {
+        state = { ...state, ...data.state }; saveState(); init(); toast('数据已导入');
+      }
+    } catch (err) { toast('文件解析失败'); }
+  };
+  reader.readAsText(file);
+}
+
+function confirmReset() {
+  state = { records: {}, totalXP: 0, streak: 0, lastDate: null, unlockedAchievements: [], currentRatings: {}, currentMeals: [], currentChecks: {}, currentSupplements: {}, photos: {}, lastWeeklyReport: null, quizCorrect: 0, quizAnswered: [], startDate: null };
+  localStorage.removeItem('regenesis_state_v2');
+  closeModal('resetModal'); init(); toast('已清空所有数据');
+}
+
+// ============ 通知 ============
+async function requestNotification() {
+  if (!('Notification' in window)) { toast('当前浏览器不支持通知'); return; }
+  if (Notification.permission === 'granted') { toast('通知已开启'); return; }
+  const perm = await Notification.requestPermission();
+  if (perm === 'granted') { toast('通知已开启'); localStorage.setItem('regenesis_notify', '1'); }
+}
+
+// ============ 初始化 ============
+function init() {
+  loadState();
+  loadToday();
+
+  document.getElementById('todayDate').textContent = formatDate(new Date());
+  document.getElementById('totalDays').textContent = Object.keys(state.records).length;
+
+  initTabs();
+  renderChecks();
+  renderMealChips();
+  renderRatings();
+  renderLevel();
+  renderAchievements();
+  renderCalendar();
+  renderPhotos();
+  renderSmartTip();
+  renderWeeklyReport();
+  renderDailyLearn();
+  renderFoodFilter();
+  renderFoodKnowledge();
+  renderTodayRecipe();
+  renderWeeklyRules();
+  renderSupplements();
+  render90DayProgress();
+  renderQuiz();
+
+  setTimeout(() => { renderCharts(); calcStats(); }, 100);
+
+  // 隐私字段
+  document.getElementById('privacyToggle').onclick = () => {
+    const c = document.getElementById('privacyContent'); c.classList.toggle('show');
+    document.getElementById('privacyToggle').textContent = c.classList.contains('show') ? '▾ 男性专项(隐私字段)' : '▸ 男性专项(隐私字段)';
+  };
+
+  document.getElementById('saveBtn').onclick = save;
+
+  // 每日一学换一条
+  document.getElementById('nextLearnBtn').onclick = () => {
+    const idx = Math.floor(Math.random() * DAILY_KNOWLEDGE.length);
+    showKnowledge(idx);
+  };
+
+  // 照片
+  document.querySelectorAll('.photo-slot').forEach(slot => {
+    slot.onclick = (e) => { if (e.target.classList.contains('photo-slot-delete')) return; currentPhotoSlot = slot.dataset.photo; document.getElementById('photoInput').click(); };
+  });
+  document.getElementById('photoInput').onchange = (e) => {
+    const file = e.target.files[0];
+    if (!file || !currentPhotoSlot) return;
+    const reader = new FileReader();
+    reader.onload = (ev) => {
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement('canvas');
+        let w = img.width, h = img.height;
+        const maxSize = 800;
+        if (w > h && w > maxSize) { h = h * maxSize / w; w = maxSize; }
+        else if (h > maxSize) { w = w * maxSize / h; h = maxSize; }
+        canvas.width = w; canvas.height = h;
+        canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+        if (!state.photos) state.photos = {};
+        state.photos[currentPhotoSlot] = canvas.toDataURL('image/jpeg', 0.7);
+        saveState(); renderPhotos(); checkAchievements(); renderAchievements(); toast('照片已保存');
+      };
+      img.src = ev.target.result;
+    };
+    reader.readAsDataURL(file); e.target.value = '';
+  };
+
+  // 工具栏
+  document.getElementById('exportBtn').onclick = exportData;
+  document.getElementById('importBtn').onclick = () => document.getElementById('importFile').click();
+  document.getElementById('importFile').onchange = (e) => { if (e.target.files[0]) importData(e.target.files[0]); e.target.value = ''; };
+  document.getElementById('notifyBtn').onclick = requestNotification;
+  document.getElementById('resetBtn').onclick = () => openModal('resetModal');
+  document.getElementById('aboutBtn').onclick = () => openModal('aboutModal');
+
+  // 首次访问
+  if (Object.keys(state.records).length === 0 && !localStorage.getItem('regenesis_seenAbout_v2')) {
+    setTimeout(() => { openModal('aboutModal'); localStorage.setItem('regenesis_seenAbout_v2', '1'); }, 800);
+  }
+
+  window.addEventListener('resize', () => { if (document.querySelector('.tab-btn[data-tab="stats"]').classList.contains('active')) setTimeout(renderCharts, 100); });
+}
+
+window.deletePhoto = deletePhoto;
+window.confirmReset = confirmReset;
+window.closeModal = closeModal;
+
+init();
+</script>
+</body>
+</html>
